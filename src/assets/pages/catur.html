@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunung Catur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+
+    <div id="homeSection" class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/catur.jpg');">
+        <div class="flex items-center justify-start min-h-screen px-28 py-16"> 
+            <div class="text-left"> 
+                <h1 class="text-white text-7xl font-bold text-shadow">Gunung Catur</h1>
+                 
+        </div>
+        
+    </div>
+    <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/bertanya.png" alt="Question Mark" class="w-40 h-40 mr-4">
+            <div>
+                <h2 class="text-xl font-bold">Apa sih Itu Gunung Catur?</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Gunung Catur adalah sebuah gunung berapi yang terletak di Pulau Bali, Indonesia. Gunung Catur terletak di bagian tengah pulau Bali, Indonesia. Secara geografis, gunung ini berada di dekat Desa Catur, yang juga memberi nama gunung tersebut.<br><br>
+
+                    Gunung Catur merupakan salah satu gunung berapi di Bali, namun tidak dikenal sebagai gunung yang sangat aktif. Aktivitas vulkanik historisnya cenderung minimal dibandingkan dengan gunung-gunung besar lainnya di Bali seperti Gunung Agung atau Gunung Batur.idak ada catatan letusan besar dari Gunung Catur dalam sejarah modern. Gunung ini dikenal lebih karena lanskap dan pemandangan sekitar dibandingkan dengan aktivitas vulkaniknya.<br><br>
+                </p>
+            </div>
+        </div>
+    
+        <div class="mt-8 text-center">
+            <h2 class="text-xl font-bold">Lokasi Gunung Catur</h2>
+            <p class="w-4/5 my-4 mx-auto text-gray-700">
+                Gunung Catur berlokasi di Banjar Tinggan, Desa Pelaga, Kecamatan Petang, Kabupaten Badung, Bali. Jika dilihat dari peta, Gunung Catur berada di antara sederetan gunung yang berada di jalur tengah Bali.
+            </p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d84153.74739709345!2d115.12211659522474!3d-8.244771529421767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd18eaadf660b7b%3A0x48cdcef1aca7cd65!2sGn.%20Catur!5e0!3m2!1sid!2sid!4v1722861622103!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                class="w-full h-96 mt-4 border-0"
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+        <br>
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/catur1.jpeg" alt="gunung catur" class="w-64 h-64 mr-4 object-cover rounded-full">
+            <div>
+                <h2 class="text-xl font-bold">Sejarah Gunung Catur</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Gunung Catur adalah bagian dari sistem vulkanik di Bali yang lebih luas. Seperti banyak gunung berapi di Indonesia, Gunung Catur terbentuk sebagai hasil dari aktivitas vulkanik yang terjadi selama jutaan tahun. Gunung ini adalah salah satu gunung yang lebih tua dibandingkan dengan gunung-gunung berapi yang lebih aktif seperti Gunung Agung dan Gunung Batur.<br><br>
+
+                    Gunung Catur merupakan gunung stratovolcano, yang berarti ia memiliki bentuk kerucut yang terbentuk dari lapisan lava dan material vulkanik yang dikeluarkan selama aktivitas gunung berapi.
+                </p>
+            </div>
+        
+        </div>
+
+        <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div class="flex items-center mb-4">
+                <img src="../img/catur4.jpg" alt="gunung batur" class="w-64 h-64 mr-4 object-cover rounded-full">
+                <div>
+                    <h2 class="text-xl font-bold">Ketinggian Gunung Catur ? </h2>
+                    <p class="w-4/5 my-4 text-gray-700">
+                        Gunung Catur memiliki ketinggian sekitar 2.096 meter (6.875 kaki) di atas permukaan laut. Gunung ini terletak di bagian tengah Pulau Bali, Indonesia, dan merupakan salah satu gunung berapi di pulau tersebut. Meskipun tidak sebesar atau seaktif gunung-gunung besar lainnya di Bali seperti Gunung Agung atau Gunung Batur, Gunung Catur tetap menawarkan pemandangan yang indah dan menjadi bagian penting dari lanskap vulkanik Bali.<br><br>
+    
+                        
+                    </p>
+                </div>
+            
+            </div>
+            
+            
+        <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div class="flex items-center mb-4">
+                <img src="../img/pendakicatur.jpg" alt="gunung agung" class="w-64 h-64 mr-4 object-cover rounded-full">
+                <div>
+                    <h2 class="text-xl font-bold">Tips Pendakian Gunung Catur? </h2>
+                    <p class="w-4/5 my-4 text-gray-700">
+                        Jika ingin mendaki gunung tersebut, para pendaki sebaiknya memilih rute yang biasa dilewati banyak orang, yaitu melalui Desa Pelaga. Karena masih terbilang sepi, bagi para pendaki pemula sebaiknya menyewa jasa tour guide.<br><br>
+
+                        Selain itu, karena masih dihuni banyak monyet, para pendaki wajib memakai pakaian panjang untuk menghindari serangan monyet. Jangan lupa pula untuk menyiapkan obat-obatan dan perlengkapan pribadi lainnya.<br><br>
+
+                        Gunung ini berlokasi di Banjar Tinggan, Desa Pelaga, Kecamatan Petang, Kabupaten Badung, Bali. Lokasi gunung ini berdekatan dengan Pura Ulun Danu Beratan Bedugul.
+
+                    
+                    </p>
+                </div>
+            
+            </div>
+            
+        
+    
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/puncakmangu2.jpg" alt="gunung agung" class="w-64 h-64 mr-4 object-cover rounded-full">
+            <div>
+                <h2 class="text-xl font-bold">Titik Tertingginya Disebut Puncak Mangu</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Puncak Gunung Catur sering disebut Pucak Mangu yang merujuk pada nama sebuah pura di puncak gunung, yakni Pura Pucak Mangu. Sampai saat ini, pura ini masih difungsikan sebagai tempat upacara adat dan juga tempat sembahyang bagi warga sekitar. <br><br>
+
+                    Sebelum menuju ke puncak Gunung Catur, pendaki bisa bersembahyang terlebih dahulu di Pura Pucak Tinggan (Pura Puncak Mangu) untuk memohon keselamatan dan ketenangan batin. Dilansir dari Babat Bali, Pura Pucak Mangu sudah ada sejak zaman megalitikum berkembang di Bali dengan bukti penemuan peninggalan lingga yang cukup besar.
+                </p>
+            </div>
+        
+        </div>
+</div>
+</div>
+</div>
+
+        
+        
+    </div> 
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-xl font-bold flex items-center justify-center mb-4">Informasi penting sebelum dan selama pendakian !</h2>
+                            <div>
+                                <h2 class="text-lg font-semibold">Persiapan Sebelum Pendakian:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Fisik dan Kesehatan: Pastikan kondisi fisik Anda baik karena pendakian Gunung Batur adalah kegiatan yang menantang. Latihan fisik dan kebugaran sangat dianjurkan sebelum pendakian.</li>
+                                    <li>Cuaca: Periksa ramalan cuaca sebelum berangkat. Pendakian biasanya dilakukan sebelum matahari terbit untuk menangkap pemandangan matahari terbit dari puncak, dan cuaca bisa sangat dingin dan berubah-ubah.</li>
+                                    <li>Perizinan: Periksa apakah Anda memerlukan izin atau membayar biaya pendakian. Biasanya, Anda harus mendaftar di pos pendakian resmi atau dengan pemandu lokal.</li>
+                                </ul>
+                            </div><br>
+                            
+                                        <div>
+                                                <h2 class="text-lg font-semibold"> Panduan dan Keamanan: </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                <ul class="list-disc pl-4">
+                                                    <li>Pemandu Lokal: Menggunakan jasa pemandu lokal sangat dianjurkan, terutama jika Anda tidak familiar dengan jalur pendakian. Pemandu dapat membantu navigasi dan memberikan informasi tentang kondisi gunung serta keselamatan.</li>
+                                                    <li>Keamanan: Selalu mengikuti petunjuk pemandu dan waspada terhadap tanda-tanda aktivitas vulkanik.</li>
+                                                  
+                                                </ul>
+                                            </div><br>
+
+                                            <div>
+                                                <h2 class="text-lg font-semibold">Jarak Pendakian Gunung Catur :  </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                
+                                                <p class="w-4/5 my-4 text-gray-700">
+                                                    Jarak pendakian dari titik awal hingga puncak umumnya sekitar 2-3 km. Pendakian ini dikenal relatif pendek namun bisa cukup menantang tergantung pada kondisi cuaca dan medan.
+                                            </p>
+                                                   
+                                        </div><br>
+ 
+                            <div>
+                                <h2 class="text-lg font-semibold">Perlengkapan yang Diperlukan:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Jaket: Bawalah dua lapis pakaian tambahan untuk pendakian Gunung Agung. Anda tidak akan membutuhkannya untuk sebagian besar pendakian, tetapi di puncaknya bisa sangat berangin dan dingin sebelum matahari terbit.</li>
+                                    <li>Alas kaki: Sepatu hiking yang kuat dan memiliki daya cengkeram yang baik adalah suatu keharusan untuk mendaki Gunung Agung. Anda akan berjalan di atas kerikil yang licin dan tanjakan atau turunan yang curam.</li>
+                                    <li>Ponco: Cuaca dapat berubah di pegunungan, jadi Anda mungkin ingin membawa jaket hujan untuk berjaga-jaga.</li>
+                                    <li>Air: Bawalah setidaknya 2 liter per orang. Ketinggian yang harus ditempuh sangatlah tinggi, dan mendekati puncak Anda juga akan mengalami sedikit penyakit ketinggian yang membuat Anda lebih cepat mengalami dehidrasi.</li>
+                                    <li>Makanan ringan: Batangan energi untuk saat Anda merasa tidak sanggup melangkah lagi.</li>
+                                    <li>Lampu Depan: Ini sangat penting untuk menemukan jalan Anda dengan aman di kegelapan. Tur pendakian Gunung Agung untuk melihat matahari terbit akan menyediakan lampu depan yang murah, tetapi lampu berkualitas milik Anda sendiri akan lebih baik.</li>
+                                    <li>Kamera: Penting! Foto-foto drone di sini juga menakjubkan, jika Anda sanggup menahan beban tambahan. </li>
+                                    
+                            </div><br>
+                            
+                            
+                        </div>
+
+                        </div>
+                    </div>
+
+                    <section class="client bg-gray-100 py-16">
+                        <div class="container mx-auto">
+                            <h2 class="text-3xl font-semibold text-center mb-8">Apa Yang Orang Katakan?</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya  merasa terpesona oleh pemandangan alam yang spektakuler, termasuk panorama Danau Beratan dan lanskap hijau yang subur di sekitarnya. Gunung Catur menawarkan pemandangan matahari terbit yang sangat indah jika Anda memilih untuk mendaki pada pagi hari.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cewek1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasakan menikmati suasana tenang dan damai yang bisa ditemukan di gunung ini. Keberadaan hutan dan udara segar memberikan pengalaman yang menyegarkan dari hiruk-pikuk kehidupan sehari-hari
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok2.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        pengalaman yang diperoleh pendakian tidak terlalu panjang, medannya bisa cukup menantang dengan beberapa bagian yang curam dan berbatu. Pendaki seringkali merasa teruji tetapi puas dengan tantangan ini.
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+ <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+</body>
+</html>

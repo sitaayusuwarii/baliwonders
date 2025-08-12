@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa Kayu Aya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+
+    <div id="homeSection" class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/kayuaya1.jpg');">
+        <div class="flex items-center justify-start min-h-screen px-28 py-16"> 
+            <div class="text-left"> 
+                <h1 class="text-white text-7xl font-bold text-shadow">Villa Kayu Aya</h1>
+                 
+        </div>
+        
+    </div>
+    <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/bertanya.png" alt="Question Mark" class="w-40 h-40 mr-4">
+            <div>
+                <h2 class="text-xl font-bold">Apa sih Itu Villa Kayu Aya?</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Villa Kayu Aya adalah sebuah resor mewah di Seminyak, Bali, yang dikenal dengan vila-vila pribadi yang menawarkan privasi, kenyamanan, dan fasilitas berkualitas tinggi. Ini adalah tempat yang ideal baginya
+                    <br><br>
+
+                    Vila ini menawarkan suasana yang tenang dengan desain yang mengedepankan keinginan dan harmoni dengan alam. Fasilitasnya biasanya meliputi kolam renang pribadi, taman yang indah, dan layanan berkualitas<br><br> 
+                </p>
+            </div>
+        </div>
+    
+        <div class="mt-8 text-center">
+            <h2 class="text-xl font-bold">Lokasi Villa Kayu Aya</h2>
+            <p class="w-4/5 my-4 mx-auto text-gray-700">
+                Villa Kayu Aya terletak di Seminyak, Bali, Indonesia. Seminyak adalah salah satu daerah populer di Bali, terkenal dengan pantai-pantainya yang indah, restoran, bar, dan butik. Lokasi Villa Kayu Aya yang strategis memungkinkan tamu untuk menikmati berbagai atraksi lokal.
+                <br><br>
+            </p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3943.9848689929104!2d115.16528937321259!3d-8.692985988549166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2472063e9fca1%3A0x7dcb39e4e696d95e!2sVilla%20Kayu%20Aya!5e0!3m2!1sid!2sid!4v1723251862965!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                class="w-full h-96 mt-4 border-0"
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+        <br>
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/kayuaya2.jpg" alt="villa kayu aya" class="w-64 h-64 mr-4 object-cover rounded-full">
+
+            <div>
+                <h2 class="text-xl font-bold">Sejarah Villa Kayu Aya</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Villa Kayu Aya merupakan bagian dari pengembangan properti di Seminyak, Bali, yang mengutamakan konsep privasi dan kemewahan. Meskipun tidak banyak informasi sejarah spesifik tentang villa ini, Villa Kayu Aya berdiri sebagai contoh dari tren pengembangan resor mewah<br><br>
+
+                    Di Bali, terutama di kawasan Seminyak, banyak villa mewah dibangun untuk memenuhi permintaan pasar yang mencari penginapan yang menawarkan kenyamanan dan privasi lebih dibandingkan dengan hotel-hotel besar. Villa Kayu Aya adalah bagian dari gelombang ini, menargetkan wisatawan yang mencari pengalaman liburan yang lebih<br><br>
+
+                    
+                </p>
+            </div>
+        
+        </div>
+
+      
+            
+        
+
+
+<div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+    <h2 class="text-2xl font-bold flex items-center justify-center mb-4">kamar Villa Kayu Aya </h2><br><br>
+    <div class="flex items-center mb-4">
+        <img src="../img/kayuaya4.jpg" alt="Adiwana Suweta" class="w-64 h-64 mr-4 object-cover rounded-full">
+        <div>
+            <h2 class="text-xl font-bold text-gray-800">Kamar deluxe</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Kamar deluxe double kami menyediakan tempat tidur king size yang nyaman, AC, TV layar datar dengan saluran satelit, ketel, dan minibar. Sarapan harian Anda akan disajikan di teras atau balkon pribadi, untuk memastikan Anda memulai hari dengan baik. Sudut sofa pribadi mengundang Anda untuk bersantai setelah seharian beraktivitas. Kamar mandi Anda dilengkapi dengan pancuran air panas dan dingin. Untuk informasi lebih lanjut, jangan ragu untuk menghubungi kami kapan saja.<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800"> Kamar Twin Deluxe</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Kamar deluxe twin kami menyediakan 2 tempat tidur terpisah yang nyaman, AC, TV layar datar dengan saluran satelit, ketel, dan minibar. Sarapan harian Anda akan disajikan di teras atau balkon pribadi, untuk memastikan Anda memulai hari dengan baik.<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800"> Kamar Keluarga Deluxe</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Kamar Keluarga Deluxe kami memberi Anda ruang ekstra di 2 lantai untuk seluruh keluarga Anda. 1 tempat tidur King size yang nyaman di lantai dasar dan 2 tempat tidur single terpisah di lantai pertama, untuk menampung hingga 4 orang.<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800"> Kamar Double Superior </h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Kamar superior kami di lantai dua menyediakan tempat tidur king size yang nyaman, AC, TV layar datar dengan saluran satelit, ketel, dan minibar. Kamar mandi Anda dilengkapi dengan pancuran hujan dengan air panas dan dingin. Untuk informasi lebih lanjut, jangan ragu untuk menghubungi kami kapan saja. Kami menantikan kedatangan Anda di desa bungalow kami yang indah.<br><br>
+
+            </p>
+
+           
+
+           
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-white shadow-md rounded-lg overflow-hidden">
+        <div class="relative">
+            <img src="../img/kayuaya1.jpg" alt="Booking hotel" class="w-full h-64 object-cover">
+        </div>
+        <div class="p-4 text-center">
+            <div class="mb-2">
+                <h4 class="text-xl font-semibold text-gray-800">Bali – Villa</h4>
+            </div>
+            
+            <p class="text-gray-600 mb-4">
+                Silahkan Klik untuk Pesan
+            </p>
+            <a href="bookingvilla.html" class="inline-block px-6 py-2 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition duration-300">Pemesanan</a>
+        </div>
+    </div>
+    
+    </div>
+
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-xl font-bold flex items-center justify-center mb-4">Detail dan Informasi Tentang Villa Kayu Aya!</h2>
+                            <div>
+                                <h2 class="text-lg font-semibold">Fasilitas  :</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Paket Natal : Rayakan Natal bersama Green Bird Villa Ubud. Nikmati manfaat tambahan untuk melengkapi masa inap Anda dengan Paket Natal kami untuk masa inap minimal 2 malam.</li>
+                                    <li>Paket Bulan Madu : Bulan madu di Bali adalah perpaduan sempurna antara alam, pantai, kemewahan, romansa, sejarah, dan makanan lezat.</li>
+                                    
+                                   
+                                </ul>
+                            </div><br>
+                            
+                                        <div>
+                                                <h2 class="text-lg font-semibold"> Layanan dan Kenyamanan: </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                <ul class="list-disc pl-4">
+                                                    <li>Layanan Kamar: Tersedia layanan kamar 24 jam untuk kenyamanan tamu, termasuk makan malam di kamar dan layanan kebersihan harian.</li>
+                                                    <li>Layanan Concierge: Layanan concierge dapat membantu tamu dengan berbagai kebutuhan seperti pemesanan tur, transportasi, dan rekomendasi tempat wisata.</li>
+                                                    
+                                                  
+                                                </ul>
+                                            </div><br>
+
+                                            <div>
+                                                <h2 class="text-lg font-semibold">  Desain dan Arsitektur: </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                <ul class="list-disc pl-4">
+                                                    <li>Desain: Villa ini dikenal dengan desain yang elegan dan mewah, memadukan elemen modern dengan sentuhan tradisional Bali. Desain interior seringkali menonjolkan material berkualitas tinggi dan detail artistik.</li>
+                                                   
+                                                  
+                                                </ul>
+                                            </div><br>
+
+
+                                        
+ 
+                            <div>
+                                <h2 class="text-lg font-semibold">Reservasi dan Tarif:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Reservasi: Tarif dan ketersediaan kamar dapat bervariasi tergantung pada musim dan permintaan. Disarankan untuk memeriksa situs web resmi villa atau platform pemesanan online untuk mendapatkan informasi terkini mengenai tarif dan melakukan reservasi.</li>
+                            </div><br>
+                            
+                            <div>
+                                <h2 class="text-lg font-semibold">Harga:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>sekitar $150 hingga $500 per malam </li>
+                                    
+                            </div><br>
+
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Cara Memeriksa Harga dan Reservasi:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Situs Web Resmi Hotel: Cek situs web resmi Adiwana Suweta untuk informasi terkini mengenai tarif kamar, promosi, dan penawaran khusus. Situs resmi sering kali memberikan informasi yang paling akurat dan terkini.</li>
+                                    <li>Platform Pemesanan Online: Gunakan platform pemesanan hotel seperti Booking.com, Agoda, Expedia, atau TripAdvisor untuk memeriksa harga kamar, ketersediaan, dan ulasan tamu. Platform ini juga sering menawarkan harga khusus dan diskon.</li>
+                                    <li>Kontak Langsung: Untuk informasi yang lebih spesifik atau jika Anda memiliki pertanyaan khusus mengenai tarif atau paket, Anda bisa menghubungi hotel langsung melalui telepon atau email.</li>
+                                    <li>Musim dan Ketersediaan: Harga kamar dapat berfluktuasi berdasarkan musim, liburan, dan tingkat permintaan. Harga mungkin lebih tinggi selama musim puncak wisata atau acara khusus di Bali.</li>
+                            </div><br>
+                            
+                        </div>
+
+                        </div>
+                    </div>
+
+                    <section class="client bg-gray-100 py-16">
+                        <div class="container mx-auto">
+                            <h2 class="text-3xl font-semibold text-center mb-8">Apa Yang Orang Katakan?</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        pengalaman yang luar biasa. Kamar kami sangat nyaman dengan pemandangan laut yang menakjubkan. Stafnya sangat ramah dan membantu, dan kami benar-benar menikmati kolam renangnya. Lokasi sangat ideal .
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cewek1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        villanya indah dan fasilitasnya sangat baik, kami merasa bahwa selama waktu kami menginap, tempat ini agak sibuk. Harga juga agak tinggi, tetapi layanan yang diberikan cukup baik.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok2.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasa bahwa harga penginapan mencerminkan kualitas layanan dan fasilitas yang ditawarkan, sementara yang lain mungkin merasa harganya sedikit tinggi dibandingkan dengan beberapa villa lain di area tersebut.
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+ <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+</body>
+</html>

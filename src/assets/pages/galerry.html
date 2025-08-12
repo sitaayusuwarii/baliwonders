@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+  <div class="flex justify-between items-center">
+      <div class="flex items-center w-80">
+          <!-- Container text dan logo -->
+          <div class="text-xl font-bold flex items-center space-x-2">
+              <span class="text-black">Bali</span>
+              <span class="text-blue-700 flex items-center">
+                  Travel
+                  <!-- Logo -->
+                  <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+              </span>
+          </div>
+      </div>
+      <div class="flex w-32 justify-between font-bold space-x-2">
+          <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+          <div class="relative">
+              <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                  Kategori
+              </button>
+              <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                  <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                  <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+              </div>
+          </div>
+          <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+      </div>
+  </div>
+</nav>
+<script>
+  // Script untuk menampilkan dropdown menu saat klik pada tombol
+  document.querySelector('button').addEventListener('click', function() {
+      const dropdownContent = this.nextElementSibling;
+      dropdownContent.classList.toggle('hidden');
+  });
+</script>
+<!-- End Navbar -->
+<!-- gambar Pantai -->
+<div class="container mx-auto px-4 py-12">
+    <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Pantai</h1>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+      <div class="relative overflow-hidden aspect-square">
+        <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+          <img src="../img/gambar1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+        <div class="p-4 flex-1 flex flex-col justify-center items-center">
+          <h4 class="text-lg font-semibold mb-2">Pantai Kelingking</h4>
+          <p class="text-gray-600 mb-2">Bali</p>
+          <a href="galerykelingking.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+      </div>
+      </div>
+      </div>
+      <div class="relative overflow-hidden aspect-square">
+        <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+          <img src="../img/pantai/balangan.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+          <h4 class="text-lg font-semibold mb-2">Pantai Balangan</h4>
+          <p class="text-gray-600 mb-2">Bali</p>
+          <a href="galerybalangan.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+      </div>
+      </div>
+      </div>
+      <div class="relative overflow-hidden aspect-square">
+        <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+          <img src="../img/pantai/Green bowl beach.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+          <h4 class="text-lg font-semibold mb-2">Pantai Green Bowl</h4>
+          <p class="text-gray-600 mb-2">Bali</p>
+          <a href="galerygreen.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+      </div>
+      </div>
+      </div>
+      <div class="relative overflow-hidden aspect-square">
+        <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+          <img src="../img/pantai/melasti.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+          <h4 class="text-lg font-semibold mb-2">Pantai Melasti</h4>
+          <p class="text-gray-600 mb-2">Bali</p>
+          <a href="galerymelasti.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+      </div>
+      </div>
+      </div>
+      <div class="relative overflow-hidden aspect-square">
+        <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+          <img src="../img/pantai/Padang Padang Beach Bali.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+          <h4 class="text-lg font-semibold mb-2">Pantai Padang Padang</h4>
+          <p class="text-gray-600 mb-2">Bali</p>
+          <a href="galerypadang.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+      </div>
+      </div>
+      </div>
+      <div class="relative overflow-hidden aspect-square">
+        <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+          <img src="../img/pantai/pantai sanur.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+          <h4 class="text-lg font-semibold mb-2">Pantai Sanur</h4>
+          <p class="text-gray-600 mb-2">Bali</p>
+          <a href="galerysanur.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+      </div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- End gambar Pantai -->
+
+
+  <!-- gambar Cagar Alam -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Cagar Alam</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/cagarAlam/bali barat.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Taman Nasional Bali Barat</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerybalibarat.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/gambar4.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Monkey Forest</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerymonkey.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/cagarAlam/Danau Buyan Dan Tamblingan.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Danau Buyan dan Tamblingan</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerybuyan.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/cagarAlam/air terjun nungnung.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Air Terjun Nungnung</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerynungnung.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/cagarAlam/alas kedaton.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Alas Kedaton</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerykedaton.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/cagarAlam/kebun raya.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Kebun Raya Bali</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerykebun.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar Cagar Alam -->
+
+
+
+<!-- gambar Persawahan -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Persawahan</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/persawahan/jatiluwih.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Jatiluwih Rice Terrace</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryjatiluwih.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/persawahan/sidemen 3.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Sidemen Rice Terrace</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerysidemen.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/gambar3.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Tegalalang Rice Terrace</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerytegalalang.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/persawahan/Belimbing Rice Terraces.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Belimbing Rice Terrace</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerybelimbing.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/persawahan/rendang rice terrace.jfif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Rendang Rice Terrace</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryrendang.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/persawahan/pupuan rice terrace.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pupuan Rice Terrace</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerypupuan.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar Persawahan -->
+
+
+<!-- gambar Pura -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Pura</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/tirtaempul.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pura Tirta Empul</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerytirtaempul.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/lempuyang.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pura Lempuyang</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerylempuyang.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/uluwatu.webp" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pura Luhur Uluwatu</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryluhuruluwatu.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/gambar2.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pura Tanah Lot</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerytanahlot.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/besakih.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pura Agung Besakih</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryagungbesakih.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/goalawah.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pura Goa Lawah</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygoalawah.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar Pura -->
+
+
+
+<!-- gambar Gunung -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Gunung</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/agung.avif" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Gunung Agung</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygunungagung.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/batur.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Gunung Batur</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygunungbatur.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/abang.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Gunung Abang</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygunungabang.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/puncakmangu.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Gunung Catur</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygunungcatur.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/batukaru.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Gunung Batukaru</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygunungbatukaru.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/sanghyang.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Gunung Sanghyang</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygunungsanghyang.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar Gunung -->
+
+
+
+<!-- gambar Tarian Kecak -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Tarian Kecak</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/gambar5.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Garuda Wisnu Kencana</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygwk.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/gambar6.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Tari Kecak Uluwatu</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerykecakuluwatu.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/kecakmelastis.webp" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Tari Kecak Melasti Beach</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerykecakmelasti.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/kecakbatubulan.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Tari Kecak Batubulan</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerykecakbatubulan.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/kecaktanahlot.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Tari Kecak Tanah Lot</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerykecaktanahlot.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/kecakubud.webp" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Pura Dalem Taman Kaja Ubud</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryubud.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar Tarian Kecak -->
+
+
+
+<!-- gambar Hotel -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Hotel</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/doublesix.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Double-Six Luxury Hotel Seminyak</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerydoublesix.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/AdiwanaSuweta.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Adiwana Suweta</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryadiwana.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/platinum1.webp" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Platinum Hotel Jimbaran Beach</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryplatinum.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/sensecanggu.png" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Sense Canggu Beach Hotel</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerysense.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/legianhotel.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Legian Beach Hotel</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerylegian.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/hotelsanur.png" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Prime Plaza Hotel Sanur</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryprime.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar Hotel -->
+
+<!-- gambar Villa -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Villa</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/villa/the edge 2.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">the edge bali</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryedge.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/villa/Villa Awang Awang.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">villa awang awang</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryawang.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/villa/shambala 2.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2"> villa shambala</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryshambala.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/greenvilla1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Green Bird Villa</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerygreenvila.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/kayuaya2.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Villa Kayu Aya</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerykayu.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/estate1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Villa Seminyak Estate & Spa</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryestate.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar villa  -->
+
+<!-- gambar Guest House -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Guest House</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/guestHouse/Bali Serenity Guest House.png" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Bali Serenity Guest House</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryserenity.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/guestHouse/sunset paradise.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Sunset Paradise Guest House</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryparadise.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/guestHouse/Tropical Oasis Guest House.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Tropical Oasis Guest House</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerytropical.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/guestHouse/dreamland guest house.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Bali Dreamland Guest House</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerydreamland.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/guestHouse/Ubud Harmony Guest House.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Ubud Harmony Guest House</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryharmony.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/guestHouse/Bali Bliss Guest House.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Bali Bliss Guest House</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerybliss.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar Guest House -->
+
+<!-- gambar wahana -->
+<div class="container mx-auto px-4 py-12">
+  <h1 class="flex items-center justify-center  px-28 py-8 text-5xl font-bold text-black">Wahana</h1>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> 
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/jetski1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+      <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Jet Ski</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryjetski.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/Flyboarding1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Flyboarding</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryFlyboarding.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/Parasailing1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2"> Parasailing</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryParasailing.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/Banana Boat1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Banana Boat</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerybanana.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/Snorkeling1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Snorkeling</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerySnorkeling.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/Wakeboarding1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Wakeboarding</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryWakeboarding.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/atv1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">ATV</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galeryATV.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat  Gambar</a>
+    </div>
+    </div>
+    </div>
+    <div class="relative overflow-hidden aspect-square">
+      <div class="bg-white rounded-lg overflow-hidden shadow-md flex flex-col justify-between">
+        <img src="../img/Seawalker1.jpg" alt="Booking hotel" class="w-full h-48 object-cover transform transition duration-300 hover:scale-110">
+    <div class="p-4 flex-1 flex flex-col justify-center items-center">
+        <h4 class="text-lg font-semibold mb-2">Seawalker</h4>
+        <p class="text-gray-600 mb-2">Bali</p>
+        <a href="galerySeawalker.html" class="bg-gray-800 text-white py-2 px-4 rounded-lg inline-block hover:bg-gray-700 transition duration-200">Lihat Gambar</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- End gambar wahana  -->
+
+ <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="footer_col">
+              <h3 class="text-2xl font-semibold">Bali Travel</h3>
+              <p class="mt-4 leading-7">
+                  Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+              </p>
+              <p class="mt-4 leading-7">
+                  Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+              </p>
+          </div>
+          <div class="footer_col">
+              <h4 class="text-2xl font-semibold">Information</h4>
+              <div class="flex items-center mt-2">
+                  <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                      <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                      <p>whatsapp</p>
+                  </a>
+              </div>
+              
+              <div class="flex items-center mt-2">
+                  <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                      <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                      <p>Tiktok</p>
+                  </a>
+              </div>
+              
+              <div class="flex items-center mt-2">
+                  <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                      <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                      <p>Instagram</p>
+                  </a>
+              </div>
+              
+          </div>
+          
+          <div class="footer_col">
+              <h4 class="text-2xl font-semibold">Top Kategori</h4>
+              <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+              <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+              <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+          </div>
+      </div>
+      <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+          Copyright @BaliTravel
+      </div>
+  </div>
+</footer>
+<!-- end footer -->
+</body></html>

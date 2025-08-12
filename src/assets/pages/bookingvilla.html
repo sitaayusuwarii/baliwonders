@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking HVilla</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-100 m-0 p-0">
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 p-4 max-w-4xl">
+        <div class="bg-white shadow-md rounded-lg p-6">
+            <div class="mb-4">
+                <a href="villa.html" class="text-blue-500 hover:text-blue-700 flex items-center">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span class="ml-2">Kembali</span>
+                </a>
+            </div>
+           
+            <h2 class=" text-center text-3xl font-semibold text-gray-800 mb-8">Bali – Villa</h2>
+            <form>
+                <div class="mb-4">
+                    <label for="firstName" class="block font-bold text-gray-700">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="lastName" class="block font-bold text-gray-700">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="address1" class="block font-bold text-gray-700">Address 1 *</label>
+                    <input type="text" id="address1" name="address1" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="city" class="block font-bold text-gray-700">City *</label>
+                    <input type="text" id="city" name="city" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="state" class="block font-bold text-gray-700">State *</label>
+                    <input type="text" id="state" name="state" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="email" class="block font-bold text-gray-700">Email Address *</label>
+                    <input type="email" id="email" name="email" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="phone" class="block font-bold text-gray-700">Phone *</label>
+                    <input type="tel" id="phone" name="phone" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="pilih_hotel" class="block font-bold text-gray-700">Pilih Villa *</label>
+                    <select id="pilih_hotel" name="pilih_hotel" class="w-full p-2 border border-gray-300 rounded-md" required>
+                        <option value="0"></option>
+                        <option value="1">the edge bali</option>
+                        <option value="2">villa awang awang</option>
+                        <option value="3">villa shambala</option>
+                        <option value="4">Green Bird Villa</option>
+                        <option value="5">Villa Kayu Aya </option>
+                        <option value="6">Villa Seminyak Estate & Spa</option>
+                    </select>
+                </div>
+            </form>
+        </div>
+        <div class="bg-white shadow-md rounded-lg p-6">
+            <p class="mb-4 text-gray-700">Silahkan Booking Pilihan Anda Terlebih dahulu!!!</p>
+            <form>
+                <div class="mb-4">
+                    <label for="checkin" class="block font-bold text-gray-700">Check-in Date *</label>
+                    <input type="date" id="checkin" name="checkin" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="checkinTime" class="block font-bold text-gray-700">Check-in Time *</label>
+                    <input type="time" id="checkinTime" name="checkinTime" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="checkout" class="block font-bold text-gray-700">Check-out Date *</label>
+                    <input type="date" id="checkout" name="checkout" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                <div class="mb-4">
+                    <label for="checkoutTime" class="block font-bold text-gray-700">Check-out Time *</label>
+                    <input type="time" id="checkoutTime" name="checkoutTime" class="w-full p-2 border border-gray-300 rounded-md" required>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="adults" class="block font-bold text-gray-700">Adults *</label>
+                    <select id="adults" name="adults" class="w-full p-2 border border-gray-300 rounded-md" required>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label for="children" class="block font-bold text-gray-700">Children *</label>
+                    <select id="children" name="children" class="w-full p-2 border border-gray-300 rounded-md" required>
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <button type="submit" class="w-full py-2 px-4 bg-gray-800 text-white rounded-md hover:bg-gray-700">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

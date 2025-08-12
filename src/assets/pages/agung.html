@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunung Agung</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+   <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+
+    <div id="homeSection" class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/agung.avif');">
+        <div class="flex items-center justify-start min-h-screen px-28 py-16"> 
+            <div class="text-left"> 
+                <h1 class="text-white text-7xl font-bold text-shadow">Gunung Agung</h1>
+                 
+        </div>
+        
+    </div>
+    <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/bertanya.png" alt="Question Mark" class="w-40 h-40 mr-4">
+            <div>
+                <h2 class="text-xl font-bold">Apa sih Itu Gunung Agung?</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Gunung Agung adalah gunung berapi aktif yang terletak di pulau Bali, Indonesia. Ini adalah gunung tertinggi di Bali, dengan ketinggian sekitar 3.031 meter (9.944 kaki) di atas permukaan laut.  Gunung Agung adalah salah satu gunung berapi aktif di Indonesia dan termasuk dalam daftar gunung berapi yang dipantau ketat oleh badan geologi. Aktivitas vulkanik gunung ini dapat mempengaruhi cuaca dan kondisi lingkungan di sekitar Bali.<br><br>
+
+                    Gunung Agung dianggap sebagai gunung yang sangat suci dalam kepercayaan Hindu Bali. Pura Agung Besakih, pura terbesar dan paling penting di Bali, terletak di lereng gunung ini. Gunung Agung dianggap sebagai pusat spiritual dan tempat bersemayamnya dewa-dewa dalam kepercayaan Hindu Bali.Gunung Agung memiliki berbagai mitologi dan legenda dalam budaya Bali. Banyak orang Bali percaya bahwa gunung ini adalah tempat tinggal para dewa dan memiliki kekuatan spiritual yang besar.<br><br>
+
+                    
+
+                </p>
+            </div>
+        </div>
+    
+        <div class="mt-8 text-center">
+            <h2 class="text-xl font-bold">Lokasi Gunung Agung</h2>
+            <p class="w-4/5 my-4 mx-auto text-gray-700">
+                Gunung Agung terletak di pulau Bali, Indonesia. Gunung Agung berada pada koordinat sekitar 8.343° S latitude dan 115.505° E longitude.Sekitar 3.031 meter (9.944 kaki) di atas permukaan laut, menjadikannya puncak tertinggi di Bali.Gunung Agung terletak di bagian timur pulau Bali. Secara administratif, gunung ini berada di Kabupaten Karangasem, yang merupakan salah satu kabupaten di Bali.<br><br>
+
+                Gunung Agung berjarak sekitar 70-80 kilometer dari Kuta dan Denpasar, pusat pariwisata dan administrasi Bali. Perjalanan ke Gunung Agung dari Kuta biasanya memakan waktu sekitar 1,5 hingga 2 jam dengan mobil, tergantung pada kondisi lalu lintas dan rute yang dipilih. Dari Ubud, yang terletak lebih dekat ke pusat Bali, jaraknya sekitar 40-50 kilometer dan dapat dicapai dalam waktu sekitar 1 hingga 1,5 jam perjalanan dengan mobil.<br><br>
+            </p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d22988.09764437938!2d115.49072519875861!3d-8.345571240571541!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd202e428b2eac7%3A0xa7d7d26cb3a3a7ad!2sGn.%20Agung!5e0!3m2!1sid!2sid!4v1722847214929!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                class="w-full h-96 mt-4 border-0"
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+        <br>
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/agung3.webp" alt="gunung agung" class="w-64 h-64 mr-4 object-cover rounded-full">
+            <div>
+                <h2 class="text-xl font-bold">Sejarah Letusan Gunung Agung</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Gunung Agung adalah gunung berapi aktif yang telah mengalami beberapa letusan besar sepanjang sejarah. Pada tahun 1963, letusan dahsyat menyapu bersih desa-desa di sekitarnya dan menewaskan 2.000 orang.Letusan Gunung Agung terakhir terjadi pada tahun 2017-2019 , saat meletus dengan awan abu raksasa setinggi 4 kilometer yang menyebabkan kekacauan di Bali. Lebih dari 100.000 penduduk setempat di Karangasem dievakuasi, dan ratusan penerbangan wisata dibatalkan atau dialihkan.<br><br>
+
+                    Saat ini, tanda-tanda akan adanya aktivitas gunung berapi di Agung terus dipantau oleh pemerintah Indonesia, dan jika terjadi gempa, terkadang gunung tersebut ditutup untuk pendaki.
+                </p>
+            </div>
+        
+        </div>
+
+        <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div class="flex items-center mb-4">
+                <img src="../img/agung5.webp" alt="gunung agung" class="w-64 h-64 mr-4 object-cover rounded-full">
+                <div>
+                    <h2 class="text-xl font-bold">Pendakian Gunung Agung: Apa yang Diharapkan ? </h2>
+                    <p class="w-4/5 my-4 text-gray-700">
+                        Trekking Matahari Terbit : Kebanyakan orang melakukan pendakian Gunung Agung pada malam hari, agar dapat tiba di puncak untuk menyaksikan matahari terbit. Salah satu manfaat utamanya adalah pagi hari cenderung lebih sering cerah, sedangkan gunung berapi ini biasanya tertutup awan pada siang hari. Tur matahari terbit Gunung Agung diawali dengan penjemputan sangat pagi (mungkin sekitar pukul 11 ​​malam) sehingga pemandu dapat mengantar Anda ke awal jalur pendakian ke puncak gunung berapi tepat saat matahari terbit.Ini berarti Anda akan tidur sangat ringan (jika ada), yang akan memperparah kesulitan seluruh perjalanan. Pernahkah Anda mencoba begadang semalaman saat mendaki selama 8 hingga 12 jam di gunung berapi yang sangat curam dan berbatu dalam kegelapan? Kemungkinannya, mungkin tidak.Pendakian matahari terbit Gunung Batur merupakan pemanasan yang baik untuk pendakian ini karena mekanisme dan medannya serupa, meskipun Batur jauh lebih pendek dan lebih mudah daripada Agung.<br><br>
+    
+                        
+                    </p>
+                </div>
+            
+            </div>
+            
+            
+        <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div class="flex items-center mb-4">
+                <img src="../img/agung6.jpg" alt="gunung agung" class="w-64 h-64 mr-4 object-cover rounded-full">
+                <div>
+                    <h2 class="text-xl font-bold">Rute Pendakian – Pura Besakih vs. Pura Pasar Agung ? </h2>
+                    <p class="w-4/5 my-4 text-gray-700">
+                        Ada dua rute utama untuk mendaki Gunung Agung. Satu dimulai dari Pura Besakih yang terkenal, sementara yang lain dimulai dari pura yang lebih kecil bernama Pura Pasar Agung: <br><br>
+
+                        Rute Besakih . Ini adalah rute terpanjang. Ada kenaikan ketinggian yang sangat besar yaitu 2.150 meter (7.000 kaki), dan pendakian memakan waktu 12 jam pulang pergi. Rute ini membawa Anda ke puncak Gunung Agung yang sebenarnya pada ketinggian 3.142 meter (10.308 kaki).<br><br>
+
+                        Rute Pasar Agung . Ini adalah rute terpendek dan paling umum. Ketinggiannya mencapai 1.500 meter (5.000 kaki) dan pendakiannya memakan waktu 8 jam pulang pergi. Rute ini tidak membawa Anda ke puncak sebenarnya, tetapi membawa Anda ke puncak palsu di tepi kawah selatan pada ketinggian 3.031 meter (9.944 kaki).<br><br>
+
+                        Kedua rute tersebut sangat sulit. Rute Pasar Agung memberikan pemandangan yang lebih baik ke bagian dalam kawah gunung berapi, sedangkan rute Besakih berakhir di punggung bukit yang tinggi dengan pemandangan seluruh lanskap yang indah.Dari jalur Pasar Agung, sebelumnya dimungkinkan untuk mencapai puncak terakhir menggunakan jalan samping yang menyatu dengan jalur Besakih di tengah jalan, tetapi tampaknya jalur ini telah rusak akibat letusan tahun 2017.
+    
+                        
+                    </p>
+                </div>
+            
+            </div>
+            
+        
+    
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/agung4.webp" alt="gunung agung" class="w-64 h-64 mr-4 object-cover rounded-full">
+            <div>
+                <h2 class="text-xl font-bold">Keselamatan Gunung Agung</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Tentu saja tidak ada jaminan keselamatan jika Anda mendaki Gunung Agung. Gunung ini merupakan gunung berapi yang masih aktif, jadi akan selalu ada risiko yang menyertainya.Akan tetapi, tampaknya letusan dahsyat tersebut biasanya terjadi dalam rentang beberapa dekade (setelah peningkatan tekanan yang lama), dan pada sebagian besar tahun tidak terjadi aktivitas vulkanik yang signifikan sama sekali.<br><br>
+
+                    Secara pribadi, saya merasa tingkat risikonya dapat diterima, dan saya ingin mendaki Agung lagi suatu saat nanti. Namun, ketahuilah batas kemampuan Anda! Ini adalah pendakian yang serius dan Anda memerlukan mobilitas yang baik.Setidaknya telah terjadi setengah lusin kematian akibat terjatuh saat pendakian Gunung Agung selama bertahun-tahun, termasuk dua kasus pada tahun 2024.Namun, kematian di gunung pada umumnya disebabkan oleh pendaki yang tidak bugar/tua, cuaca buruk, dan/atau mendaki tanpa pemandu.
+                </p>
+            </div>
+        
+        </div>
+</div>
+</div>
+</div>
+
+        
+        
+    </div> 
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-xl font-bold flex items-center justify-center mb-4">Informasi penting sebelum dan selama pendakian !</h2>
+                            <div>
+                                <h2 class="text-lg font-semibold">Persiapan Sebelum Pendakian:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Fisik dan Kesehatan: Pastikan kondisi fisik Anda baik karena pendakian Gunung Agung adalah kegiatan yang menantang. Latihan fisik dan kebugaran sangat dianjurkan sebelum pendakian.</li>
+                                    <li>Cuaca: Periksa ramalan cuaca sebelum berangkat. Pendakian biasanya dilakukan sebelum matahari terbit untuk menangkap pemandangan matahari terbit dari puncak, dan cuaca bisa sangat dingin dan berubah-ubah.</li>
+                                    <li>Perizinan: Periksa apakah Anda memerlukan izin atau membayar biaya pendakian. Biasanya, Anda harus mendaftar di pos pendakian resmi atau dengan pemandu lokal.</li>
+                                </ul>
+                            </div><br>
+                            
+                                        <div>
+                                                <h2 class="text-lg font-semibold"> Panduan dan Keamanan: </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                <ul class="list-disc pl-4">
+                                                    <li>Pemandu Lokal: Menggunakan jasa pemandu lokal sangat dianjurkan, terutama jika Anda tidak familiar dengan jalur pendakian. Pemandu dapat membantu navigasi dan memberikan informasi tentang kondisi gunung serta keselamatan.</li>
+                                                    <li>Keamanan: Selalu mengikuti petunjuk pemandu dan waspada terhadap tanda-tanda aktivitas vulkanik. Gunung Agung adalah gunung berapi aktif, jadi pastikan untuk memantau informasi terbaru dari pihak berwenang tentang aktivitas vulkanik.</li>
+                                                  
+                                                </ul>
+                                            </div><br>
+
+                                            <div>
+                                                <h2 class="text-lg font-semibold">Gunung Agung Tanpa Pemandu – Arah :  </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                
+                                                <p class="w-4/5 my-4 text-gray-700">
+                                                    Jika Anda bertekad mendaki Gunung Agung tanpa pemandu wisata, rintangan pertama adalah menemukan titik awal pendakian di malam hari. Anda harus mengikuti petunjuk di bawah ini dengan saksama. Saat Anda mencapai gerbang, jangan masuk ke dalam, tetapi belok kiri dan berjalanlah mengelilingi bagian luar kuil. Turuni tangga kecil, lalu lurus melintasi fondasi beton datar di dekat sisi kuil.Di tepi pepohonan, Anda akan melihat jalan setapak kecil yang mengarah ke hutan. Ikuti jalan setapak ini dan teruslah naik, naik, naiki lereng hingga Anda muncul dari barisan pepohonan beberapa jam kemudian di dekat puncak gunung.Saat Anda melewati batas pepohonan, jalan setapak menjadi lebih sulit untuk dilalui. Beberapa batu besar ditandai dengan tanda panah cat semprot putih dan kata-kata dalam bahasa Indonesia, tetapi hampir tidak mungkin untuk melihatnya dalam kegelapan.Saran terbaik yang dapat saya berikan untuk bagian pendakian adalah belok kanan setiap kali Anda menemukan percabangan di jalan setapak. Untuk mencapai bibir kawah, Anda harus menyeberangi palung dengan memanjat bebatuan di sisi kanan.Sekali lagi, saya sangat menyarankan untuk tidak mendaki Gunung Agung tanpa pemandu.
+                                                    
+                                                   
+                                                   
+                                                        <div class="container mx-auto">
+                                                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                                                <div class="bg-white rounded-lg shadow-lg p-6 flex items-center justify-center">
+                                                                    <img src="../img/petunjukagung.jpg" alt="client" class="rounded-lg w-full h-full object-cover">
+                                                                </div>
+                                                                
+                                                                <div class="bg-white rounded-lg shadow-lg p-6 flex items-center justify-center">
+                                                                    <img src="../img/petunjukagung2.jpg" alt="client" class="rounded-lg w-full h-full object-cover">
+                                                                </div>
+                                                                
+                                                                <div class="bg-white rounded-lg shadow-lg p-6 flex items-center justify-center">
+                                                                    <img src="../img/petunjukagung3.jpg" alt="client" class="rounded-lg w-full h-full object-cover">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                   
+                                                    
+                                                  
+                                                 </p>
+                                            </div><br>
+                            
+                            <div>
+                                <h2 class="text-lg font-semibold">Perlengkapan yang Diperlukan:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Jaket: Bawalah dua lapis pakaian tambahan untuk pendakian Gunung Agung. Anda tidak akan membutuhkannya untuk sebagian besar pendakian, tetapi di puncaknya bisa sangat berangin dan dingin sebelum matahari terbit.</li>
+                                    <li>Alas kaki: Sepatu hiking yang kuat dan memiliki daya cengkeram yang baik adalah suatu keharusan untuk mendaki Gunung Agung. Anda akan berjalan di atas kerikil yang licin dan tanjakan atau turunan yang curam.</li>
+                                    <li>Ponco: Cuaca dapat berubah di pegunungan, jadi Anda mungkin ingin membawa jaket hujan untuk berjaga-jaga.</li>
+                                    <li>Air: Bawalah setidaknya 2 liter per orang. Ketinggian yang harus ditempuh sangatlah tinggi, dan mendekati puncak Anda juga akan mengalami sedikit penyakit ketinggian yang membuat Anda lebih cepat mengalami dehidrasi.</li>
+                                    <li>Makanan ringan: Batangan energi untuk saat Anda merasa tidak sanggup melangkah lagi.</li>
+                                    <li>Lampu Depan: Ini sangat penting untuk menemukan jalan Anda dengan aman di kegelapan. Tur pendakian Gunung Agung untuk melihat matahari terbit akan menyediakan lampu depan yang murah, tetapi lampu berkualitas milik Anda sendiri akan lebih baik.</li>
+                                    <li>Kamera: Penting! Foto-foto drone di sini juga menakjubkan, jika Anda sanggup menahan beban tambahan. </li>
+                                    
+                            </div><br>
+                            
+                            
+                        </div>
+
+                        </div>
+                    </div>
+
+                    <section class="client bg-gray-100 py-16">
+                        <div class="container mx-auto">
+                            <h2 class="text-3xl font-semibold text-center mb-8">Apa Yang Orang Katakan?</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasa puas dan bangga setelah berhasil mencapai puncak Gunung Agung. Puncaknya adalah titik tertinggi di Bali, dan mencapai tujuan ini sering kali dianggap sebagai pencapaian besar.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cewek1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasakan kepuasan emosional dan ketenangan setelah mencapai puncak dan melihat hasil dari usaha mereka.Selain kepuasan fisik, pencapaian mental dari menyelesaikan pendakian yang menantang sering kali memberikan rasa pencapaian yang mendalam.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok2.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Gunung Agung sering memberikan inspirasi dan motivasi untuk menghadapi tantangan lain dalam kehidupan.Saya merasa merasa bersyukur atas kesempatan untuk mengalami keindahan alam dan tantangan yang ditawarkan oleh pendakian. Ini sering disertai dengan apresiasi terhadap kekuatan dan keindahan alam.
+
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+  <!-- footer -->
+  <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+</body>
+</html>

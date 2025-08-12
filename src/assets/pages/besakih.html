@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pura Agung Besakih</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+
+    <div id="homeSection" class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/besakih1.jpg');">
+        <div class="flex items-center justify-start min-h-screen px-28 py-16"> 
+            <div class="text-left"> 
+                <h1 class="text-white text-7xl font-bold text-shadow">Pura Agung Besakih</h1>
+                <h2 class="text-white text-5xl mt-2 text-shadow font-semibold">Rendang</h2> 
+        </div>
+        
+    </div>
+    <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/bertanya.png" alt="Question Mark" class="w-40 h-40 mr-4">
+            <div>
+                <h2 class="text-xl font-bold">Apa sih Itu Pura Agung Besakih?</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Pura Besakih adalah pura terbesar di Pulau Bali yang dianggap sebagai pusat keagamaan bagi umat Hindu Bali. Pura ini terletak di kaki Gunung Agung, gunung tertinggi di Pulau Bali yang awalnya juga dikenal dengan nama Giri Toh Langkir, beradaa di Desa Besakih, Kecamatan Rendang, Kabupaten Karangasem, sekitar 30 km di sebelah timur kota Denpasar.<br><br>
+
+                    Kawasan Pura Agung Besakih merupakan kawasan suci di Pulau Bali yang memiliki kekhasan adat dan budaya yang berlandaskan pada filosopi Tri Hita Karana. Sesuai dengan ajaran dalam Agama Hindu, di Pura Besakih terdapat berbagai simbol/ lambang dari berbagai aspek dalam kehidupan. Di sini tertuang konsep tentang hubungan manusia dengan Tuhan (Parhyangan), manusia dengan sesamanya (Pawongan), dan manusia dengan alam lingkungannya (Palemahan). Konsep ini dikenal dengan nama Tri Hita Karana, yaitu tiga hubungan yang menciptakan keharmonisan hidup.<br><br>
+
+                    
+
+                </p>
+            </div>
+        </div>
+    
+        <div class="flex items-center mt-8">
+           
+            <div>
+                <h2 class="text-xl font-bold">Lokasi Pura Agung Besakih</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Pura Agung Besakih berada di lereng Gunung Agung, yang merupakan gunung berapi tertinggi di Bali dengan ketinggian sekitar 3.031 meter di atas permukaan laut. Lokasi ini memberikan pemandangan spektakuler dari pura ke sekelilingnya, termasuk lembah dan daerah pedesaan di bawahnya.<br><br>
+
+                    Pura ini terletak pada ketinggian sekitar 1.000 meter di atas permukaan laut, yang memungkinkan pengunjung menikmati pemandangan yang menakjubkan dari ketinggian tersebut.<br><br>
+
+                </p>
+                
+            </div>
+            <img src="../img/lokasi.png" alt="Map" class="w-40 h-40 mr-2">
+        </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/besakih3.jpg" alt="pura agung besakih" class="w-64 h-64 mr-4 object-cover rounded-full">
+            <div>
+                <h2 class="text-xl font-bold">Sejarah dan makna Pura Agung Besakih</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Pura Agung Besakih diyakini telah ada sejak abad ke-8, meskipun beberapa bagian dari kompleks ini mungkin lebih tua. Pembangunan awal pura ini dilakukan oleh Mpu Kuturan, seorang pendeta Hindu yang sangat dihormati, yang dianggap telah memperkenalkan sistem pura Bali yang terstruktur.<br><br>
+
+                    Selama berabad-abad, pura ini mengalami berbagai perluasan dan renovasi. Pura ini berkembang menjadi pusat keagamaan utama dan kompleks yang mencakup lebih dari 80 pura kecil yang terletak di lereng Gunung Agung.<br><br>
+                    Pura ini didedikasikan untuk beberapa dewa utama dalam agama Hindu Bali, termasuk Trimurti (Brahma, Vishnu, dan Shiva). Pura ini memiliki berbagai bangunan dan altar yang didedikasikan untuk dewa-dewa tersebut.
+                    Pura Agung Besakih sering disebut sebagai "Pura Ibu" atau "Mother Temple" karena perannya sebagai pusat spiritual utama di Bali. Pura ini dianggap sebagai tempat penyembahan utama dan merupakan titik pusat dalam sistem pura Bali.
+
+    
+                </p>
+            </div>
+            
+        </div>
+        
+    </div> 
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-xl font-bold flex items-center justify-center mb-4">Informasi kunjungan Pura Agung Besakih</h2>
+                <p class="mt-2 text-gray-700">
+                            <div>
+                                <h2 class="text-lg font-semibold">Jam Buka dan Tiket Masuk:</h2>
+                            </div>
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Jam Buka:</strong></p>
+                            
+                                <ul class="list-disc pl-4">
+                                    <li>Pura Agung Besakih umumnya buka setiap hari dari pagi hingga sore. Jam operasional spesifik dapat bervariasi, terutama pada hari-hari upacara. </li>
+                                    
+                                </ul>
+                            </div>
+
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Tiket Masuk:</strong></p>
+                                
+                                <ul class="list-disc pl-4">
+                                    <li>wisatawan internasional :  IDR 60.000 hingga IDR 100.000</li>
+                                    <li>wisatawan domestik (WNI) :  IDR 10.000 hingga IDR 20.000.</li>
+                                
+                                </ul>
+                            </div>
+
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Biaya Tambahan:</strong></p>
+                                
+                                <ul class="list-disc pl-4">
+                                    <li>Sarung atau Selendang :  IDR 10.000 hingga IDR 20.000. </li>
+                                    <li>Pemandu Lokal :   IDR 200.000 hingga IDR 500.000</li>
+                                
+                                </ul>
+                            </div><br>
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Fasilitas :</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Tempat Parkir: Tersedia tempat parkir untuk kendaraan di dekat pura. Namun, area parkir bisa menjadi sibuk selama waktu upacara besar.</li>
+                                    <li>Fasilitas Umum: Terdapat beberapa warung dan kios di sekitar pura yang menjual makanan, minuman, dan souvenir. Pastikan untuk membawa uang tunai, karena tidak semua tempat menerima kartu kredit.</li>
+                                </ul>
+                            </div><br>
+                            
+                            
+                            <div>
+                                <h2 class="text-lg font-semibold">Ketentuan Khusus Saat Mengunjungi Pura Agung Besakih :</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Sarung dan Selendang: Pengunjung harus mengenakan sarung dan selendang yang biasanya disediakan di area pura atau dapat dibawa sendiri. Sarung dan selendang ini digunakan untuk menutupi bagian tubuh dari pinggang ke bawah.</li>
+                                    <li>Hindari Pakaian Ketat: Pakaian harus sopan. Hindari memakai celana pendek atau pakaian yang terlalu terbuka.</li>
+                                    <li>Kepala: Pengunjung biasanya tidak diperbolehkan mengenakan topi atau aksesori di kepala saat berada di area pura.</li>
+                                    <li>Berperilaku Sopan: Selalu bersikap sopan dan hormat. Jangan berbicara keras, tertawa, atau berperilaku tidak pantas.</li>
+                                    <li>Jangan Menginjak Suci: Hindari menginjak area yang dianggap suci. Biasanya, area tertentu dalam pura dikhususkan untuk upacara dan tidak boleh dimasuki oleh pengunjung.</li>
+                                    <li>Periksa Aturan: Selalu periksa aturan mengenai fotografi. Beberapa area mungkin memiliki batasan atau melarang pengambilan foto untuk menghormati upacara atau keagamaan.</li>
+                                    <li>Ikuti Alur Upacara: Jika ada upacara berlangsung, ikuti alur dan jangan mengganggu jalannya upacara.</li>
+                                    <li>Berdoa dan Menghormati: Jika ingin berdoa atau memberikan persembahan, lakukan dengan cara yang sesuai dan hormati tradisi setempat.</li>
+                                    <li>Buang Sampah pada Tempatnya: Jaga kebersihan dengan membuang sampah pada tempatnya dan tidak meninggalkan sampah sembarangan.</li>
+                                    <li>Gunakan Pemandu Lokal: Jika tidak familiar dengan aturan atau tata cara, disarankan untuk menggunakan jasa pemandu lokal yang dapat memberikan informasi dan memastikan kunjungan Anda sesuai dengan adat dan aturan.</li>
+                                </ul>
+                            </div><br>
+                            
+                        </div>
+
+                        
+                    </div>
+
+                    <section class="client bg-gray-100 py-16">
+                        <div class="container mx-auto">
+                            <h2 class="text-3xl font-semibold text-center mb-8">Apa Yang Orang Katakan?</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasa terharu dan kagum melihat keindahan arsitektur dan tata letak pura yang megah. Pura Agung Besakih, sebagai kompleks pura terbesar dan paling suci di Bali, memiliki struktur yang sangat mengesankan dan pemandangan yang menakjubkan.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cewek1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Suasana yang tenang dan khidmat di kompleks pura sering kali memberikan rasa kedamaian dan ketenangan. Lingkungan sekitar yang alami, serta suasana spiritual pura, mendukung perasaan ini.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok2.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasa terinspirasi oleh dedikasi dan kesungguhan masyarakat Bali dalam menjalankan ritual dan menjaga tradisi mereka. Keberagaman dan kekayaan budaya yang terlihat di pura dapat memotivasi dan memberikan perspektif baru.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+   <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+</body>
+</html>

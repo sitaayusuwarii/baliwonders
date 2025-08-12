@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legian Beach Hotel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+
+    <div id="homeSection" class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/legianhotel2.jpg');">
+        <div class="flex items-center justify-start min-h-screen px-28 py-16"> 
+            <div class="text-left"> 
+                <h1 class="text-white text-7xl font-bold text-shadow">Legian Beach Hotel</h1>
+                 
+        </div>
+        
+    </div>
+    <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/bertanya.png" alt="Question Mark" class="w-40 h-40 mr-4">
+            <div>
+                <h2 class="text-xl font-bold">Apa sih Itu Legian Beach Hotel?</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Legian Beach Hotel adalah sebuah hotel bintang lima yang terletak di kawasan Legian, Bali, Indonesia. Terkenal karena lokasinya yang strategis di sepanjang Pantai Legian, hotel ini menawarkan pemandangan pantai yang menakjubkan serta berbagai fasilitas mewah untuk kenyamanan tamu.  <br><br>
+
+                    Hotel ini biasanya memiliki beberapa kolam renang, termasuk kolam renang utama yang menghadap pantai serta kolam renang anak-anak.Menyediakan fasilitas spa untuk perawatan relaksasi dan kebugaran, termasuk pijat, perawatan wajah, dan layanan kesehatan lainnya.<br><br> 
+                </p>
+            </div>
+        </div>
+    
+        <div class="mt-8 text-center">
+            <h2 class="text-xl font-bold">Lokasi Legian Beach Hotel</h2>
+            <p class="w-4/5 my-4 mx-auto text-gray-700">
+                Jalan Melasti, Legian, Bali, Indonesia. Terletak di tepi pantai, hotel ini memberikan akses mudah ke Pantai Legian yang terkenal, yang menawarkan pasir putih dan ombak yang ideal untuk berselancar.<br><br>
+            </p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4847.003709869602!2d115.16626877238424!3d-8.708775613093321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd246e70c982cf3%3A0xa1a25f603a56e36b!2sLegian%20Beach%20Hotel!5e0!3m2!1sid!2sid!4v1723172570985!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                class="w-full h-96 mt-4 border-0"
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+        <br>
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/legianhotel.jpg" alt="Legian Beach Hotel" class="w-64 h-64 mr-4 object-cover rounded-full">
+
+            <div>
+                <h2 class="text-xl font-bold">Sejarah Legian Beach Hotel</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Legian Beach Hotel adalah salah satu hotel yang lebih lama di Bali, dengan sejarah yang panjang dalam industri perhotelan di kawasan tersebut. Hotel ini telah berkembang seiring waktu untuk memenuhi kebutuhan dan harapan tamu dengan standar yang terus meningkat. Legian Beach Hotel pertama kali dibuka pada tahun 1983. Hotel ini merupakan salah satu pelopor dalam industri perhotelan di kawasan Legian, Bali, yang saat itu mulai berkembang sebagai destinasi wisata populer. <br><br>
+
+                    Hotel ini didirikan oleh keluarga lokal yang memiliki visi untuk menyediakan akomodasi mewah yang memadukan desain tradisional Bali dengan kenyamanan modern.Sejak pembukaannya, hotel ini telah mengalami beberapa tahap pengembangan untuk meningkatkan fasilitas dan layanan. Penambahan kamar, renovasi, dan pembaruan fasilitas dilakukan secara berkala untuk memenuhi harapan tamu yang terus meningkat.<br><br>
+
+                    Legian Beach Hotel memiliki sejarah yang kaya dan telah berkontribusi pada perkembangan industri pariwisata di Bali. Dengan perpaduan antara tradisi Bali dan kenyamanan modern, serta komitmen terhadap pelayanan berkualitas, hotel ini terus menjadi pilihan populer di antara wisatawan yang mencari pengalaman menginap yang memuaskan di tepi pantai Legian.
+                </p>
+            </div>
+        
+        </div>
+
+        <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div class="flex items-center mb-4">
+                <img src="../img/legianhotel1.webp.crdownload" alt="Ketinggian Legian Beach Hotel?" class="w-64 h-64 mr-4 object-cover rounded-full">
+                <div>
+                    <h2 class="text-xl font-bold">Ketinggian Legian Beach Hotel? </h2>
+                    <p class="w-4/5 my-4 text-gray-700">
+                        Legian Beach Hotel tidak memiliki ketinggian yang spesifik karena hotel ini bukanlah gedung pencakar langit atau struktur tinggi. Sebaliknya, hotel ini dirancang dengan arsitektur yang lebih rendah dan lebih terintegrasi dengan lingkungan sekitar, terutama mengingat lokasinya yang langsung di tepi pantai Legian.<br><br>
+                        
+                        Ketinggian Legian Beach Hotel lebih mengacu pada desain yang terintegrasi dengan lingkungan pantai dan arsitektur Bali tradisional yang menekankan pengalaman mendalam dengan alam dan budaya lokal, daripada pencakar langit atau struktur tinggi. Ini menciptakan suasana santai dan menyenangkan yang sesuai dengan tujuan hotel sebagai tempat berlibur tepi pantai.
+                    </p>
+                </div>
+
+                    
+            
+            </div>
+
+            
+            
+            
+        <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div class="flex items-center mb-4">
+                <img src="../img/legianhotel2.jpg" alt="Keunikan Legian Beach Hotel?" class="w-64 h-64 mr-4 object-cover rounded-full">
+                <div>
+                    <h2 class="text-xl font-bold">Keunikan Legian Beach Hotel? </h2>
+                    <p class="w-4/5 my-4 text-gray-700">
+                        Legian Beach Hotel menawarkan berbagai keunikan yang membuatnya menonjol di antara hotel-hotel di Bali. Salah satu keunikan utama Legian Beach Hotel adalah lokasinya yang langsung berada di tepi Pantai Legian. Ini memungkinkan tamu untuk menikmati akses mudah ke pantai berpasir putih dan pemandangan laut yang menakjubkan. <br><br>
+
+                        Legian Beach Hotel menawarkan keunikan melalui lokasi tepi pantai yang menakjubkan, desain tradisional Bali yang autentik, fasilitas mewah, dan pengalaman budaya yang kaya. Ini menciptakan suasana yang ideal bagi tamu yang mencari liburan yang memadukan keindahan alam, budaya lokal, dan kenyamanan modern.<br><br>
+
+                    
+                    </p>
+                </div>
+            
+            </div>
+</div>
+</div>
+
+<div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+    <h2 class="text-2xl font-bold flex items-center justify-center mb-4">kamar dan suite Legian Beach Hotel</h2><br><br>
+    <div class="flex items-center mb-4">
+        <img src="../img/legianhotel3.jpg.crdownload" alt=" Legian Beach Hotel" class="w-64 h-64 mr-4 object-cover rounded-full">
+        <div>
+            <h2 class="text-xl font-bold text-gray-800">Kamar Deluxe:</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Kamar Deluxe dirancang dengan gaya tradisional Bali yang elegan dan nyaman. Kamar ini biasanya memiliki balkon atau teras pribadi yang menghadap ke taman atau kolam renang.Tempat tidur king-size atau twin
+                AC
+                TV layar datar dengan saluran internasional
+                Minibar
+                Kamar mandi en-suite dengan shower atau bathtub
+                Wi-Fi gratis
+                Fasilitas pembuat kopi/teh<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800"> Kamar Pool View:</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Kamar ini menawarkan pemandangan kolam renang yang indah. Dekorasinya memadukan elemen Bali dengan kenyamanan modern.Tempat tidur king-size atau twin
+                Balkon atau teras dengan pemandangan kolam renang
+                TV layar datar
+                Minibar
+                Kamar mandi en-suite
+                Wi-Fi gratis<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800">Kamar Beach Front:</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Kamar ini menawarkan pemandangan langsung ke Pantai Legian. Ini adalah pilihan ideal bagi tamu yang ingin menikmati pemandangan laut yang spektakuler.Tempat tidur king-size
+                Balkon pribadi dengan pemandangan pantai
+                TV layar datar
+                Minibar
+                Kamar mandi en-suite
+                Wi-Fi gratis<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800">Suite Beach Front:</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Suite ini menawarkan ruang yang lebih luas dan pemandangan langsung ke pantai. Ideal untuk keluarga atau pasangan yang mencari pengalaman menginap mewah.Ruang tamu terpisah
+                Balkon atau teras pribadi dengan pemandangan pantai
+                Tempat tidur king-size
+                TV layar datar
+                Minibar
+                Kamar mandi en-suite dengan bathtub
+                Wi-Fi gratis
+                Fasilitas pembuat kopi/teh<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800"> Suite Deluxe:</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Suite Deluxe menawarkan lebih banyak ruang dan kenyamanan, sering kali dengan area duduk terpisah dan balkon atau teras yang luas.Ruang tamu dan kamar tidur terpisah
+                Balkon atau teras pribadi
+                Tempat tidur king-size
+                TV layar datar
+                Minibar
+                Kamar mandi en-suite dengan bathtub
+                Wi-Fi gratis
+                Fasilitas pembuat kopi/teh<br><br>
+
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800"> Villa:</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Hotel ini juga menawarkan villa pribadi yang menyediakan lebih banyak privasi dan ruang, cocok untuk tamu yang mencari pengalaman menginap yang lebih eksklusif.Kolam renang pribadi
+                Ruang tamu dan area makan terpisah
+                Balkon atau teras dengan pemandangan taman atau pantai
+                Tempat tidur king-size
+                TV layar datar
+                Minibar
+                Kamar mandi en-suite dengan bathtub
+                Wi-Fi gratis<br><br>
+
+            </p>
+
+           
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-white shadow-md rounded-lg overflow-hidden">
+        <div class="relative">
+            <img src="../img/legianhotel1.webp.crdownload" alt="Booking hotel" class="w-full h-64 object-cover">
+        </div>
+        <div class="p-4 text-center">
+            <div class="mb-2">
+                <h4 class="text-xl font-semibold text-gray-800">Bali – Hotel</h4>
+            </div>
+            
+            <p class="text-gray-600 mb-4">
+                Silahkan Klik untuk Pesan
+            </p>
+            <a href="bookinghotel.html" class="inline-block px-6 py-2 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition duration-300">Pemesanan</a>
+        </div>
+    </div>
+    
+    </div>
+
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-xl font-bold flex items-center justify-center mb-4">Detail dan Informasi Tentang Hotel !</h2>
+                            <div>
+                                <h2 class="text-lg font-semibold">Fasilitas  :</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Kamar: Hotel ini menawarkan berbagai tipe kamar dan suite yang dirancang dengan gaya modern dan elegan. Kamar dilengkapi dengan fasilitas seperti AC, TV layar datar, minibar, brankas, dan akses Wi-Fi gratis. Beberapa kamar juga memiliki balkon atau teras dengan pemandangan laut atau taman.</li>
+                                    <li>Suite: Suite di hotel ini seringkali lebih luas dan dilengkapi dengan fasilitas tambahan seperti ruang tamu terpisah, Jacuzzi, atau kolam renang pribadi.</li>
+                                    <li>Kolam Renang : Hotel ini memiliki kolam renang outdoor yang besar dan seringkali terletak di area dengan pemandangan laut yang menakjubkan. Area di sekitar kolam renang dilengkapi dengan tempat tidur matahari dan lounge area untuk bersantai.</li>
+                                    <li>Restoran: Hotel ini memiliki restoran yang menyajikan berbagai jenis masakan internasional dan lokal. Restoran sering kali menawarkan pemandangan laut dan suasana makan yang santai.</li>
+                                    <li>Bar: Bar di hotel menawarkan berbagai minuman, koktail, dan makanan ringan, menciptakan tempat yang ideal untuk bersantai sambil menikmati pemandangan.</li>
+                                    <li>Spa: Terdapat fasilitas spa di hotel yang menawarkan berbagai layanan perawatan tubuh dan relaksasi, termasuk pijat tradisional Bali, perawatan wajah, dan body scrubs.</li>
+                                    <li>Pusat Kebugaran: Hotel ini menyediakan pusat kebugaran dengan peralatan modern bagi tamu yang ingin menjaga rutinitas olahraga mereka selama liburan.</li>
+                                    <li>Ruang Pertemuan: Fasilitas ruang pertemuan dan konferensi tersedia untuk tamu bisnis atau acara khusus.</li>
+                                    <li>Pusat Bisnis: Terdapat pusat bisnis dengan fasilitas untuk keperluan bisnis seperti komputer, printer, dan akses internet.</li>
+                                   
+                                </ul>
+                            </div><br>
+                            
+                                        <div>
+                                                <h2 class="text-lg font-semibold"> Layanan dan Kenyamanan: </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                <ul class="list-disc pl-4">
+                                                    <li>Layanan Kamar: Tersedia layanan kamar 24 jam untuk kenyamanan tamu, termasuk makan malam di kamar dan layanan kebersihan harian.</li>
+                                                    <li>Layanan Concierge: Layanan concierge dapat membantu tamu dengan berbagai kebutuhan seperti pemesanan tur, transportasi, dan rekomendasi tempat wisata.</li>
+                                                    <li>Akses Pantai: Hotel ini memiliki akses langsung ke Pantai Seminyak, memungkinkan tamu untuk menikmati aktivitas pantai seperti berenang, berselancar, atau sekadar bersantai di pasir.</li>
+                                                  
+                                                </ul>
+                                            </div><br>
+
+                                            <div>
+                                                <h2 class="text-lg font-semibold">  Desain dan Arsitektur: </h2>
+                                            </div>
+                                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                                <ul class="list-disc pl-4">
+                                                    <li>Desain: Hotel ini dikenal dengan desain yang elegan dan mewah, memadukan elemen modern dengan sentuhan tradisional Bali. Desain interior seringkali menonjolkan material berkualitas tinggi dan detail artistik.</li>
+                                                   
+                                                  
+                                                </ul>
+                                            </div><br>
+
+
+                                        
+ 
+                            <div>
+                                <h2 class="text-lg font-semibold">Reservasi dan Tarif:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Reservasi: Tarif dan ketersediaan kamar dapat bervariasi tergantung pada musim dan permintaan. Disarankan untuk memeriksa situs web resmi hotel atau platform pemesanan online untuk mendapatkan informasi terkini mengenai tarif dan melakukan reservasi.</li>
+                            </div><br>
+                            
+                            <div>
+                                <h2 class="text-lg font-semibold">Harga:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Kamar Deluxe: IDR 1.500.000 - IDR 2.500.000 per malam</li>
+                                    <li>Kamar Pool View: IDR 2.000.000 - IDR 3.000.000 per malam</li>
+                                    <li>Kamar Beach Front: IDR 2.500.000 - IDR 4.000.000 per malam</li>
+                                    <li>Suite Beach Front:IDR 4.000.000 - IDR 6.000.000 per malam
+                                    </li>
+                                    <li>Suite Deluxe:IDR 3.500.000 - IDR 5.500.000 per malam</li>
+                                    <li>Villa :  IDR 6.000.000 - IDR 10.000.000 per malam
+                                    </li>
+                            </div><br>
+
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Cara Memeriksa Harga dan Reservasi:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Situs Web Resmi Hotel: Cek situs web resmi Legian Beach Hotel untuk informasi terkini mengenai tarif kamar, promosi, dan penawaran khusus. Situs resmi sering kali memberikan informasi yang paling akurat dan terkini.</li>
+                                    <li>Platform Pemesanan Online: Gunakan platform pemesanan hotel seperti Booking.com, Agoda, Expedia, atau TripAdvisor untuk memeriksa harga kamar, ketersediaan, dan ulasan tamu. Platform ini juga sering menawarkan harga khusus dan diskon.</li>
+                                    <li>Kontak Langsung: Untuk informasi yang lebih spesifik atau jika Anda memiliki pertanyaan khusus mengenai tarif atau paket, Anda bisa menghubungi hotel langsung melalui telepon atau email.</li>
+                                    <li>Musim dan Ketersediaan: Harga kamar dapat berfluktuasi berdasarkan musim, liburan, dan tingkat permintaan. Harga mungkin lebih tinggi selama musim puncak wisata atau acara khusus di Bali.</li>
+                            </div><br>
+                            
+                        </div>
+
+                        </div>
+                    </div>
+
+                    <section class="client bg-gray-100 py-16">
+                        <div class="container mx-auto">
+                            <h2 class="text-3xl font-semibold text-center mb-8">Apa Yang Orang Katakan?</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        pengalaman yang luar biasa. Kamar kami sangat nyaman dengan pemandangan laut yang menakjubkan. Stafnya sangat ramah dan membantu, dan kami benar-benar menikmati kolam renangnya. Lokasi sangat ideal untuk menjelajahi Seminyak."
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cewek1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        hotelnya indah dan fasilitasnya sangat baik, kami merasa bahwa selama waktu kami menginap, tempat ini agak sibuk. Harga juga agak tinggi, tetapi layanan yang diberikan cukup baik.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok2.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasa bahwa harga penginapan mencerminkan kualitas layanan dan fasilitas yang ditawarkan, sementara yang lain mungkin merasa harganya sedikit tinggi dibandingkan dengan beberapa hotel lain di area tersebut.
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+  <!-- footer -->
+  <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+</body>
+</html>

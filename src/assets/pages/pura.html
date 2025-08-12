@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pura</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    
+     <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script><br><br>
+<!-- End Navbar -->
+
+    <div class="container mx-auto px-4 py-8">
+       
+        <h2 class=" text-center text-3xl font-semibold text-gray-800 mb-8">Bali – Pura</h2>
+            
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Pura Tirta Empul -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/tirtaempul.jpg" alt="Pura Tirta Empul" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Pura Tirta Empul</h2>
+                    <p class="text-sm leading-relaxed mb-4">Pura Tirta Empul merupakan salah satu pura Hindu yang juga menjadi destinasi favorit para traveler yang berkunjung ke Bali.Di dalam pura terdapat mata air suci yang dipercaya memiliki banyak khasiat, salah satunya untuk mensucikan diri dari kotoran baik secara lahir maupun batin.</p>
+                    <a href="tirtaempul.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- pura lempuyang -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/lempuyang.jpg" alt="pura lempuyang" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Pura Lempuyang</h2>
+                    <p class="text-sm leading-relaxed mb-4">Pura Lempuyang ialah sebuah pura yang terletak di bagian timur Pulau Dewata.Pura ini mulai ramai diperbincangkan sekitar 3 tahun lalu, ketika banyak yang posting foto ketika berada di sebuah gapura dengan latar Gunung Agung yang gagah. </p>
+                    <a href="lempuyang.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- pura luhur uluwatu -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/uluwatu.webp" alt="pura luhur uluwatu" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Pura Luhur Uluwatu</h2>
+                    <p class="text-sm leading-relaxed mb-4">Pura Uluwatu merupakan pura yang berada di wilayah Desa Adat Pecatu. Pura yang terletak di ujung barat daya pulau Bali di atas anjungan batu karang yang terjal dan tinggi serta menjorok ke laut merupakan Pura Sad Kayangan yang dipercaya oleh orang Hindu. </p>
+                    <a href="uluwatu.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Pura Tanah Lot -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/gambar2.jpg" alt="pura tanah lot" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Pura Tanah Lot</h2>
+                    <p class="text-sm leading-relaxed mb-4">Tanah Lot Temple, atau Pura Tanah Lot, adalah salah satu dari tujuh pura laut penting di Bali dan merupakan salah satu ikon paling terkenal dan banyak dikunjungi di pulau tersebut.</p>
+                    <a href="tanahlottample.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Pura Agung Besakih -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/besakih.jpg" alt="pura agung besakih" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Pura Agung Besakih</h2>
+                    <p class="text-sm leading-relaxed mb-4">Pura Besakih Adalah adalah sebuah komplek Pura yang terletak di Desa Besakih. Komplek Pura Besakih terdiri dari 1 Pura Pusat dan 18 Pura Pendamping (1 Pura Basukian dan 17 Pura Lainnya). </p>
+                    <a href="besakih.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- pura goa lawah -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/goalawah.jpg" alt="pura goa lawah" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Pura Goa Lawah</h2>
+                    <p class="text-sm leading-relaxed mb-4">Pura Goa Lawah adalah salah satu pura terpenting di Bali, Indonesia. Pura ini terletak di Desa Pesinggahan. pura ini memiliki fungsi sebagai pusat pemujaan dan tempat suci bagi umat Hindu di Bali.</p>
+                    <a href="goalawah.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tegalalang Rice Terrace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    
+   <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar --><br>
+
+<!-- Home Section -->
+    <div class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/gambar3.jpg');">
+    <div class="flex items-center justify-center min-h-screen px-28 py-24">
+        <div class="text-center">
+            <h1 class="text-6xl font-bold text-white">Tegalalang Rice Terrace</h1>
+            <h2 class="capitalize font-bold w-full mx-auto my-4 text-white whitespace-nowrap">T E G A L A L A N G</h2>
+        </div>
+    </div>
+    </div>
+<!-- End Home Section -->
+
+ <!-- detail section -->
+ <div class="px-28 p-5 flex items-center justify-between my-10">
+    <div class="w-1/5">
+        <img src="../img/tegalalang1 (1).jfif" alt="Detail page" class="w-full">
+    </div>
+
+    <div class="w-3/4">
+        <h1 class="capitalize  text-3xl  text-black font-bold">Apa sih itu Tegalalang Rice Terrace?</h1>
+        <p>Tegalalang Rice Terraces yakni sawah Tegalalang di Ubud yang terkenal dengan pemandangan sawah yang indah dan sistem irigasi inovatif yang dibuat oleh penduduk setempat. Dikenal sebagai subak, yakni sistem irigasi koperasi tradisional Bali yang diturunkan oleh leluhur yang dihormati bernama Rsi Markandeya pada abad ke-8. Panorama alam di objek wisata ini sangat terkenal dan merupakan tempat favorit bagi wisatawan untuk berhenti dan mengambil foto. Para pelukis dan pecinta alam juga senang mengunjungi tempat ini untuk melepas penat. Terdapat banyak kios dan cafe di sekitar lokasi, seperti Rice Terrace Cafe dan Cafe Dewi.</p>
+    </div>
+ </div>
+
+   <div class="px-28 p-5 flex items-center justify-between">
+       <div class="w-3/2">
+           <h1 class="capitalize  text-3xl  text-black font-bold">lokasi Tegalalang Rice Terrace</h1>
+           <p class="w-4/5 my-4 text-lg">Tegalalang Rice Terrace berada di utara Ubud. Tempat wisata ini tepatnya terletak di Jl. Raya Tegallalang, Ceking, Kecamatan Tegallalang, Kabupaten Gianyar.
+            Tegalalang Rice Terraces membentuk 3 lanskap bertingkat yang paling indah di wilayah Ubud yakni Tegalalang Rice Terraces Ubud, dan yang lainnya berada di desa Pejeng dan Campuhan. Tegalalang Rice Terraces sendiri menawarkan pemandangan indah yang menyebar ke bawah sebelum Anda dan jauh ke sisi jauh lembah. 
+           </p>
+       </div>
+       <div class="w-3/5">
+           <img src="../img/lokasi.png" alt="gambar hero section" class="w-full">
+       </div>
+   </div>
+
+ <div class="px-28 p-5 flex items-center justify-between my-10">
+    <div class="w-1/5">
+        <img src="../img/tegalalang1 (2).jfif" alt="Detail page" class="w-full">
+    </div>
+
+    <div class="w-3/4">
+        <h1 class="capitalize  text-3xl  text-black font-bold">Keunikan Tegalalang Rice Terrace</h1>
+        <p>Panorama alam di objek wisata ini sangat terkenal dan merupakan tempat favorit bagi wisatawan untuk berhenti dan mengambil foto. Para pelukis dan pecinta alam juga senang mengunjungi tempat ini untuk melepas penat. Terdapat banyak kios dan cafe di sekitar lokasi, seperti Rice Terrace Cafe dan Cafe Dewi. Dengan pemandangan yang indah dan mudah dijangkau, Tegalalang Rice Terraces menawarkan tempat berfoto para pengguna instagram. Selain itu Anda bisa bersantai sambil menikmati minuman kelapa hijau yang segar.</p>
+    </div>
+ </div>
+   <!-- end detail section -->
+
+     <!-- info -->
+   <div class="container mx-auto max-w-7xl bg-gray-100">
+    <h2 class="text-3xl font-bold text-center my-8">Hal umum tentang Tegalalang Rice Terrace</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3 class="text-3xl font-bold text-center my-8">Jam Operasional Tegalalang Rice Terrace</h3>
+        <p class="text-gray-700 text-center">Destinasi wisata Tegalalang Rice Terrace tidak memiliki waktu operasional khusus. Kamu dapat datang kapanpun untuk menikmati pemandangan sawah. Namun, restoran, cafe, atau fasilitas lain sekitar hanya buka hingga pukul 18.00. Jam terbaik untuk datang ke Tegalalang Rice Terrace adalah saat sore hari atau sekitar pukul 15.00.
+        </p>
+      </div>
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3 class="text-3xl font-bold text-center my-8">Harga Tiket Masuk Tegalalang Rice Terrace</h3>
+        <p class="text-gray-700 text-center">Kita dapat menikmati beberapa wahana dengan harga yang terjangkau. Berikut ini rincian harga tiket masuk dan wahananya: <br>
+            - Tiket Masuk Wisatawan: Rata-rata Rp 10.000 <br>
+            - Spot Foto: Rp 5.000 <br>
+            - Bali Swing: Rp 150.000 <br>
+            - Flying Fox: Rp 150.000 <br>
+            Apabila kamu membawa kendaraan, kamu perlu mengeluarkan tarif parkir. Berikut ini rincian tarif parkir Tegalalang Rice Terrace: <br>
+            
+            - Parkir Motor: Rp 1.000 <br>
+            - Parkir Mobil: Rp 2.000 <br>
+            - Parkir Bus: Rp 5.000 <br>
+        </p>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3  class="text-3xl font-bold text-center my-8">Daya Tarik Tegalalang Rice Terraced </h3>
+        <p class="text-gray-700 text-center">
+            Daya tarik Tegalalang Rice Terrace yaitu spot fotonya yang instagramable. Pihak pengelola telah menyediakan beberapa spot foto khusus untuk para pengunjung yang ingin mengambil gambar. <br>
+            Kamu juga dapat menikmati kuliner di sekitar kawasan Tegalalang Rice Terrace. Di sekitar tempat wisata tersebut tersedia warung, cafe, dan restoran yang dapat kamu coba. Rumah makan tersebut menawarkan pemandangan terasering sawah yang menakjubkan.
+        </p>
+      </div>
+    </div>
+</div>
+    <!-- end info -->
+     <br>
+
+ <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+
+</body>
+</html>

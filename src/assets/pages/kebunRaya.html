@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Kebun Raya </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+     <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+
+    <div id="homeSection" class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/cagarAlam/kebun\ raya\ 1.jpg');">
+        <div class="flex items-center justify-center min-h-screen px-28 py-16">
+            <div class="text-center">
+                <h1 class="text-white text-7xl font-bold text-shadow">Kebun Raya</h1>
+                <h2 class="text-white text-5xl mt-2 text-shadow font-semibold">Candikuning-Tabanan</h2>
+            </div>
+        </div>
+        
+    </div>
+    <div class="max-w-6xl mx-auto bg-white p-4 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/cagarAlam/kebun raya 2.jfif" alt="Kebun Raya" class="w-72 h-72 mr-6 rounded-[20px]">
+            <div class="w-full">
+                <h2 class="text-xl font-bold"> Kebun Raya </h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Kebun Raya adalah area konservasi dan penelitian botani yang memiliki koleksi berbagai jenis tanaman dari berbagai belahan dunia. Kebun Raya di Indonesia yang paling terkenal adalah Kebun Raya Bogor, tetapi ada juga Kebun Raya lain seperti Kebun Raya Bali dan Kebun Raya Cibodas yang menawarkan keindahan alam dan kekayaan botani.<br><br>
+
+                    <div>
+                        <h2 class="text-lg font-semibold">Keunikan Kebun Raya </h2>
+                    </div>
+                    <ul class="list-disc pl-4">
+                        <li>Koleksi Anggrek: Salah satu yang terbesar di Indonesia, menampilkan berbagai spesies anggrek eksotis.</li>
+                        <li>Taman Paku-Pakuan: Menampilkan berbagai jenis paku-pakuan (ferns) yang langka dan unik.</li> 
+                        <li>Taman Kaktus: Memiliki koleksi kaktus dan sukulen dari berbagai belahan dunia.</li>
+                      <li>Taman Usada: Menampilkan berbagai tanaman obat tradisional yang digunakan dalam pengobatan Bali.</li>                   
+                      <li>Suasana Sejuk: Terletak di ketinggian 1.250-1.450 meter di atas permukaan laut, kebun raya ini menawarkan suasana sejuk dan pemandangan indah pegunungan.</li>
+                    </ul>
+                    <br>
+                </p>
+            </div>
+        </div>
+    
+        <div class="mt-8 text-center">
+            <h2 class="text-xl font-bold">Lokasi Kebun Raya </h2>
+            <p class="w-4/5 my-4 mx-auto text-gray-700">
+                Kebun Raya Bali terletak di Desa Candikuning, Kecamatan Baturiti, Kabupaten Tabanan, Bali. Berjarak sekitar 60 km dari Denpasar dan dapat dicapai dalam waktu sekitar 1,5 - 2 jam perjalanan dengan mobil.<br><br>
+        
+            </p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126344.570013681!2d115.01000734335938!3d-8.2761215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd1890c3c22210d%3A0x894393636ac67dc5!2sKebun%20Raya%20Eka%20Karya%20Bali!5e0!3m2!1sid!2sid!4v1723198190803!5m2!1sid!2sid"
+                class="w-full h-96 mt-4 border-0"
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+        <br>
+    </div>
+
+    <div class="max-w-6xl mx-auto bg-white p-4 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/cagarAlam/kebun raya 3 (1).jfif" alt="Kebun Raya" class="w-72 h-72 mr-6 rounded-[20px]">
+            <div class="w-full">
+                <h2 class="text-xl font-bold">Sejarah Kebun Raya </h2>
+                <p class="my-4 text-gray-700">
+                    Kebun Raya Bali didirikan pada 15 Juli 1959 oleh Kementerian Pertanian Indonesia sebagai cabang dari Kebun Raya Bogor. Awalnya, kebun raya ini hanya memiliki luas 50 hektar, tetapi kini telah berkembang menjadi sekitar 157,5 hektar. Kebun raya ini didirikan untuk tujuan penelitian dan konservasi flora pegunungan tropis, serta sebagai tempat rekreasi dan pendidikan bagi masyarakat.
+                </p>
+            </div>
+        </div>
+    </div>
+    <br>
+    
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-xl font-bold flex items-center justify-center mb-4">Panduan Wisata Kebun Raya </h2>
+                <p class="mt-2 text-gray-700">
+                            <div>
+                                <h2 class="text-lg font-semibold">Jam Buka dan Tiket Masuk:</h2>
+                            </div>
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Jam Buka:</strong></p>
+                            
+                                <ul class="list-disc pl-4">
+                                    <li>Setiap hari dari pukul 08:00 hingga 18:00 WITA.</li>
+                                    
+                                </ul>
+                            </div>
+
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Tiket Masuk:</strong></p>
+                                
+                                <ul class="list-disc pl-4">
+                                    
+                                    <li>Dewasa: Rp 20.000 per orang</li>
+                                    <li>Anak-anak: Rp 15.000 per orang</li>
+                                    <li>Parkir Kendaraan: Rp 3.000 untuk sepeda motor, Rp 6.000 untuk mobil</li>
+                                    
+                                </ul>
+                            </div><br>
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Biaya Tambahan</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Jasa Pemandu: Rp 50.000 - Rp 100.000 (tergantung pada durasi dan negosiasi)</li>
+                                    <li>Biaya Sewa Sepeda: Rp 25.000 - Rp 50.000 per jam</li>
+                                  
+                                </ul>
+                            </div><br>  
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Fasilitas dan Aktifitas yang Bisa Dilakukan di Kebun Raya</h2>
+                            </div>
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Fasilitas</strong></p>
+                            
+                                <ul class="list-disc pl-4">
+                                    <li>Parkir: Area parkir yang luas untuk kendaraan roda dua dan roda empat.</li>
+                                    <li>Toilet: Fasilitas toilet yang bersih dan tersebar di berbagai lokasi.</li>
+                                        <li>Warung dan Kafe: Menyediakan makanan dan minuman.</li>
+                                            <li>Toko Suvenir: Menjual berbagai suvenir khas Kebun Raya Bali.</li>
+                                                <li>Area Piknik: Tempat untuk bersantai dan menikmati makanan bersama keluarga.</li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Aktivitas</strong></p>
+                                
+                                <ul class="list-disc pl-4">
+                                    
+                                    <li>Menjelajahi Taman-Taman Tematik: Mengunjungi berbagai taman seperti Taman Anggrek, Taman Kaktus, dan Taman Paku-Pakuan.</li>
+                                    <li>Fotografi: Mengambil foto pemandangan alam, bunga, dan taman-taman indah.
+                                    <li>Bersepeda: Menyewa sepeda dan berkeliling Kebun Raya.</li>
+                                    <li>Birdwatching: Mengamati berbagai jenis burung yang hidup di kawasan kebun raya.</li>
+                                  
+                                </ul>
+                            </div><br>  
+                        </div>
+                        <br><br>
+                        <a href="galerry.html#balangan">
+                            <button class="bg-blue-500 text-white font-bold py-2 px-4 rounded hover:bg-blue-700 transition duration-300">
+                                Lihat Gallery Kebun Raya 
+                            </button>
+                        </a>
+                        </div>
+<br>
+                    
+                    <section class="client bg-gray-100 py-16">
+                        <div class="container mx-auto">
+                            <h2 class="text-3xl font-semibold text-center mb-8">Apa Yang Orang Katakan?</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Kebun Raya Bali adalah tempat yang sempurna untuk melarikan diri dari hiruk-pikuk kota. Taman-taman indah dan suasana yang tenang membuatnya sangat menyenangkan.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cewek1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Mengunjungi Kebun Raya Bali adalah pengalaman yang luar biasa. Udara segar dan pemandangan pegunungan yang menakjubkan membuat saya merasa sangat rileks.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok2.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Tempat ini sangat cocok untuk trekking ringan. Pemandangan alamnya luar biasa dan koleksi tanaman eksotisnya sangat menarik.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+
+  <!-- footer -->
+  <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>

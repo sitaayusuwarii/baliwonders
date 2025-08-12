@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelingking Beach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+<!-- Home Section -->
+    <div class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/kelingkingBeach.png');">
+    <div class="flex items-center justify-center min-h-screen px-28 py-24">
+        <div class="text-center">
+            <h1 class="text-6xl font-bold text-white">Kelingking Beach</h1>
+            <h2 class="capitalize font-bold w-full mx-auto my-4 text-white whitespace-nowrap">Nusa Penida</h2>
+        </div>
+    </div>
+    </div>
+<!-- End Home Section -->
+
+ <!-- detail section -->
+ <div class="px-28 p-5 flex items-center justify-between my-10">
+    <div class="w-1/5">
+        <img src="../img/bertanya.png" alt="Detail page" class="w-full">
+    </div>
+
+    <div class="w-4/5">
+        <h1 class="capitalize  text-3xl  text-black font-bold">Apa sih itu kelingking beach?</h1>
+        <p>Kelingking Beach, atau dikenal juga sebagai Pantai Kelingking, adalah salah satu destinasi yang paling menakjubkan di Pulau Nusa Penida, bagian dari kepulauan Bali, Indonesia. Terkenal dengan pemandangan tebing yang menyerupai ekor singa yang curam turun ke air biru laut Bali, pantai ini menjadi daya tarik utama bagi wisatawan yang mencari pengalaman alam yang spektakuler dan fotogenik.</p>
+    </div>
+ </div>
+   <!-- end detail section -->
+
+ 
+   <div class="px-28 p-5 flex items-center justify-between">
+       <div class="w-4/5">
+           <h1 class="capitalize  text-3xl  text-black font-bold">lokasi kelingking beach</h1>
+           <p class="w-4/5 my-4 text-lg">Kelingking Beach terletak di Pulau Nusa Penida, salah satu dari tiga pulau utama di sebelah tenggara Bali, Indonesia. Lokasi Kelingking Beach beralamatkan di Dusun Karang Dawa, Desa Bunga Mekar, Kecamatan Nusa Penida. Pantai Kelingking adalah salah satu tempat yang direkomendasikan untuk Anda kunjungi saat berwisata di pulau Bali.
+            Kelingking Beach Nusa Penida Bali menghadirkan keindahan surga yang tersembunyi dan masih jarang sekali wisatawan yang mengunjunginya.Pulau Nusa Penida sendiri terletak sekitar 20 kilometer di sebelah tenggara Bali dan dapat dijangkau dengan kapal cepat atau feri dari pelabuhan-pelabuhan utama seperti Sanur, Padang Bai, atau Serangan di Bali. </p>
+       </div>
+       <div class="w-1/5">
+           <img src="../img/lokasi.png" alt="gambar hero section" class="w-full">
+       </div>
+   </div>
+
+   
+ <!-- detail section -->
+ <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+    <div class="flex items-center mb-4">
+        <img src="../img/kelingking2.jpeg" alt="Kelingking Beach" class="w-64 h-64 mr-4 object-cover rounded-full">
+        <div>
+            <h2 class="text-xl font-bold">Tinggi tebing dan tantangan menuju pantai kelingking beach</h2>
+            <p class="w-4/5 my-4 text-gray-700">
+                Tebing di Kelingking Beach memiliki ketinggian yang mencapai sekitar 200 hingga 300 meter di atas permukaan laut. Tantangan untuk mencapai pantai ini terutama terletak pada akses jalur darat yang berliku, curam, dan berbatu di Pulau Nusa Penida, serta pendakian turun yang curam untuk mencapai pantai itu sendiri. Tantangan yang mungkin akan dihadapi adalah jalan berliku dan berbatu, kondisi jalur turun, kondisi fisik, cuaca dan kondisi lainnya<br><br>
+
+            </p>
+        </div>
+    </div>
+</div><br>
+   <!-- end detail section -->
+
+   <div class="container mx-auto max-w-7xl bg-gray-100">
+    <h2 class="text-3xl font-bold text-center my-8">FAQ Pertanyaan Umum Kelingking beach</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3 class="text-3xl font-bold text-center my-8">Berapa harga tiket masuk kelingking beach?</h3>
+        <p class="text-gray-700 text-center">Harga tiket masuk kelingking beach secara resmi hanya dikenakan biaya sebesar 5.000 untuk wisatawan lokal.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3 class="text-3xl font-bold text-center my-8">Bisakah trekking turun ke pantai kelingking?</h3>
+        <p class="text-gray-700 text-center">Tentu bisa tapi anda harus berada disana lebih pagi dan menghabiskan waktu seharian di kelingking. Turunan cukup curam dan melewati mungkin lebih 300 anak tangga alami.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3 class="text-3xl font-bold text-center my-8">Apa yang perlu dipersiapkan ke kelingking beach?</h3>
+        <p class="text-gray-700 text-center">
+            1. Sunblock
+            2. Kondisi Tubuh Fit
+            3. Botol Mineral Water
+            4. Topi dan Sun glass
+            5. Masker (karena jalan menuju lokasi berdebu)
+            6. Camera
+        </p>
+      </div>
+    </div>
+</div>
+
+    <!-- ulasan -->
+    <div class="container mx-auto max-w-7xl bg-gray-100">
+        <h2 class="text-3xl font-bold text-center my-8">Apa kata orang tentang Pantai Kelingking Beach?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+            <img src="../img/ulasan1.jfif" alt="1" class="w-24 h-24 rounded-full object-cover mb-4">
+            <p class="text-gray-700 text-center">Pengalaman yang luar biasa, kami melihat banyak ikan pari! Pemandu wisata Budi berusaha keras untuk memberikan kami perjalanan dan pengalaman yang menyenangkan, orangnya sangat baik!</p>
+            <p class="text-gray-500 text-center mt-4">Orang-orang di kapal juga berusaha sebaik mungkin untuk menunjukkan ikan pari dan terumbu karang kepada kami. Saya sangat merekomendasikannya!</p>
+          </div>
+    
+          <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+            <img src="../img/ulasan2.jfif" alt="2" class="w-24 h-24 rounded-full object-cover mb-4">
+            <p class="text-gray-700 text-center">Perjalanan ini luar biasa, kami dapat melihat seluruh pulau dan pengemudi kami sangat hebat! Dia tahu banyak tempat tersembunyi yang tidak terlalu ramai dan pemandangannya bagus! Sangat direkomendasikan.</p>
+            <p class="text-gray-500 text-center mt-4">Sopirnya sangat baik, sangat direkomendasikan!</p>
+          </div>
+    
+          <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+            <img src="../img/ulasan3.jfif" alt="3" class="w-24 h-24 rounded-full object-cover mb-4">
+            <p class="text-gray-700 text-center">Saya sangat merekomendasikan tur ini. Kami melihat banyak ikan pari di titik manta. Semuanya terorganisasi dengan baik, dan sopir pribadi kami, sangat profesional dan ramah untuk tur ke berbagai objek wisata di pulau ini. Sopirnya sangat baik, sangat direkomendasikan!</p>
+          </div>
+        </div>
+      </div>
+      <br>
+
+ <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+
+</body>
+</html>

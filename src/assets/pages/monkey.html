@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monkey Forest</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar -->
+
+<!-- Home Section -->
+    <div class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/monkey4.png');">
+    <div class="flex items-center justify-center min-h-screen px-28 py-24">
+        <div class="text-center">
+            <h1 class="text-6xl font-bold text-white">Monkey Forest</h1>
+            <h2 class="capitalize font-bold w-full mx-auto my-4 text-white whitespace-nowrap">U B U D</h2>
+        </div>
+    </div>
+    </div>
+<!-- End Home Section -->
+
+ <!-- detail section -->
+ <div class="px-28 p-5 flex items-center justify-between my-10">
+    <div class="w-1/5">
+        <img src="../img/monkey1 (2).jfif" alt="Detail page" class="w-full" >
+    </div>
+
+    <div class="w-2/3">
+        <h1 class="capitalize text-3xl text-black font-bold margin-right: 2cm;">Apa sih itu Monkey Forest?</h1> 
+        <p>Monkey Forest Ubud atau disebut juga Mandala Suci Wenara Wana merupakan sebuah kawasan cagar alam sekaligus komplek candi yang terletak di Ubud, Bali. Tempat ini merupakan salah satu destinasi wisata populer di Ubud dan sering dikunjungi oleh lebih dari 10.000 wisatawan setiap bulannya. Kawasan ini menjadi tempat tinggal bagi sekitar 340 ekor Macaca fascicularis yang lebih dikenal dengan kera ekor panjang. Kawanan monyet ini terbagi menjadi empat kelompok yang masing-masing menempati kawasan berbeda di dalam hutan.</p>
+    </div>
+</div>
+   <!-- end detail section -->
+
+ 
+   <div class="px-28 p-5 flex items-center justify-between">
+       <div>
+           <h1 class="capitalize  text-3xl  text-black font-bold">lokasi monkey forest</h1>
+           <p class="w-5/5 my-4 text-lg">Monkey Forest Ubud tepat berada di Jalan Monkey Forest Ubud, Kabupaten Gianyar, Bali, 80571. Kalau wisatawan memulai perjalanan dari bandara Ngurah Rai, maka diperlukan waktu sekitar 1 jam 15 menit dengan menempuh jarak sejauh 36 kilometer. Sementara itu, apabila berangkat dari kawasan Kuta, maka wisatawan harus menempuh perjalanan sejauh 43 kilometer dengan estimasi waktu tempuh selama 1 jam 30 menit.</p>
+       </div>
+       <div class="w-4/5">
+           <img src="../img/monkey3.jfif" alt="gambar hero section" class="w-full">
+       </div>
+   </div>
+
+   <!-- detail section -->
+ <div class="px-28 p-5 flex items-center justify-between my-10">
+    <div class="w-1/4">
+        <img src="../img/monkey1.jfif" alt="Detail page" class="w-full">
+    </div>
+
+    <div class="w-2/3">
+        <h1 class="capitalize  text-3xl  text-black font-bold">Keunikan Monkey Forest</h1>
+        <p>Ubud Monkey Forest berada di tempat yang dikelilingi dengan tumbuhan dan persawahan hijau. Objek wisata cagar alam ini merupakan habitat bagi tak kurang dari 650 ekor kera. Kera yang menggantungkan hidupnya di Ubud Monkey Forest berjenis kera ekor panjang (Macaca fascicularis). Karena koleksi kera dan beragam aktivitas yang bisa dinikmati, kawasan ini pun menjadi begitu populer hingga mendapat sorotan dunia internasional. <br><br> Hutan cagar alam di Ubud ini memiliki lahan seluas 12,5 hektar. Selain dihuni oleh ratusan monyet, Monkey Forest Ubud juga menjadi rumah bagi pepohonan nan hijau dan segar. Umur pepohonan di kawasan ini pun bahkan mencapai ratusan tahun. Pengunjung bisa menikmati asrinya hutan dengan berkeliling Monkey Forest Ubud . Segarnya udara akan membuat pengunjung merasa rileks dan melepaskan rasa penat yang membebani.</p>
+    </div>
+ </div>
+   <!-- end detail section -->
+
+    <!-- info -->
+   <div class="container mx-auto max-w-7xl bg-gray-100">
+    <h2 class="text-3xl font-bold text-center my-8">Hal umum tentang Monkey Forest</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3 class="text-3xl font-bold text-center my-8">Harga tiket masuk Monkey Forest</h3>
+        <p class="text-gray-700 text-center">Keistimewaan Ubud Monkey Forest dapat dinikmati dengan membayar harga tiket masuk yang cukup terjangkau. Bagi orang dewasa, diwajibkan untuk membeli tiket masuk dengan harga senilai Rp80.000 per orang. Sementara itu, anak-anak berusia 3 hingga 12 tahun cukup membayarnya seharga Rp60.000 per orang saja. Adapun parkir kendaraan akan dikenakan tarif Rp2.000 bagi sepeda motor dan Rp1.000 setiap 1 jam berikutnya, sedangkan mobil wajib membayar biaya parkir senilai Rp5.000 untuk 1 jam pertama dan Rp2.000 untuk setiap 1 jam berikutnya.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3 class="text-3xl font-bold text-center my-8">Jam Buka dan Waktu Kunjungan Terbaik</h3>
+        <p class="text-gray-700 text-center">Monkey Forest Ubud mulai beroperasi setiap jam 08.30 hingga 18.00 WITA. Wisatawan hanya boleh membeli tiket on the spot selambat-lambatnya pada jam 17.30 WITA. Namun, kunjungan yang paling direkomendasikan ialah pada pukul 14:00. Waktu tersebut adalah momen setelah monyet mendapatkan makanan dari pihak pengelola sehingga makhluk tersebut sudah kenyang dan relatif mengurangi sikap agresifnya. Tentu saja, pawang akan selalu mengawasi perilaku kera yang tidak wajar dan membahayakan bagi pengunjung.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center justify-center min-h-[350px]">
+        <h3  class="text-3xl font-bold text-center my-8">Fasilitas Ekstra di Ubud Monkey Forest </h3>
+        <p class="text-gray-700 text-center">
+            Beragam fasilitas yang menunjang kunjungan ke Monkey Forest Ubud jadi semakin berkesan. Mulai dari Open stage, Main Temple, Dragon Stair/Tangga Naga, Center Point, Exhibition Hall, Holly Pool, Tree Adoption, Entrance to Holy Spring, Holy Spring temple, Deer Stable, hingga Rumah Kompos. Jadi, pastikan untuk menjelajahi setiap sudut-sudut istimewa tersebut, ya.
+        </p>
+      </div>
+    </div>
+</div>
+    <!-- end info -->
+     <br>
+
+
+ <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunung</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    
+<!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar --><br>
+    <div class="container mx-auto px-4 py-8">
+       
+        <h2 class=" text-center text-3xl font-semibold text-gray-800 mb-8">Bali – Gunung</h2>
+            
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Gunung Agung -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/agung.avif" alt="Gunung Agung" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Gunung Agung</h2>
+                    <p class="text-sm leading-relaxed mb-4">Gunung Agung adalah gunung berapi aktif yang terletak di pulau Bali, Indonesia. Ini adalah gunung tertinggi di Bali, dengan ketinggian sekitar 3.031 meter (9.944 kaki) di atas permukaan laut.  Gunung Agung adalah salah satu gunung berapi aktif di Indonesia dan termasuk dalam daftar gunung berapi yang dipantau ketat oleh badan geologi. </p>
+                    <a href="agung.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Gunung Batur -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/batur.jpg" alt="Gunung Batur" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Gunung Batur</h2>
+                    <p class="text-sm leading-relaxed mb-4">Gunung Batur adalah sebuah gunung berapi aktif di Kecamatan Kintamani, Kabupaten Bangli, Bali, Indonesia.[1] Sisi tenggara dari kaldera yang berukuran 10×13 km ini sebagian besar berisi danau kaldera. Baik kaldera yang lebih besar, dan kaldera yang lebih kecil 7,5 km dibentuk oleh runtuhnya ruang magma gunung.</p>
+                    <a href="batur.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Gunung Abang -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/abang.jpg" alt="Gunung Abang" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Gunung Abang</h2>
+                    <p class="text-sm leading-relaxed mb-4">Gunung Abang bali ini adalah sebuah gunung yang menjadi salah satu tujuan pendakian gunung di Bali. Gunung ini berlokasi di wilayah kabupaten Bangli, Bali. Persisnya di kecamatan Kintamani.Mendaki gunung Abang adalah aktivitas pendakian yang paling di sukai oleh para wisatawan baik domestik maupun mancanegara.</p>
+                    <a href="abang.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Gunung Puncak Mangu -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/puncakmangu.jpg" alt="Gunung Puncak Mangu" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Gunung Catur</h2>
+                    <p class="text-sm leading-relaxed mb-4">Gunung ini lebih dikenal sebagai Pucak Mangu karena di puncaknya terdapat sebuah pura yang bernama Pura Pucak Mangu. Di puncak tersebut, pendaki akan menemukan sesajen. Selain itu, pura ini juga masih aktif dijadikan sebagai tempat upacara adat.</p>
+                    <a href="catur.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Gunung Batukaru -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/batukaru.jpg" alt="Gunung Batukaru" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Gunung Batukaru</h2>
+                    <p class="text-sm leading-relaxed mb-4">gunung tertinggi kedua di pulau Bali setelah Gunung Agung dengan ketinggian 2.276 meter di atas permukaan laut. Gunung Batukaru merupakan gunung berapi yang tidak aktif, terletak di Kecamatan Penebel, Kabupaten Tabanan, Bali, Indonesia.</p>
+                    <a href="batukaru.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Gunung Sanghyang -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/sanghyang.jpg" alt="Gunung Sanghyang" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Gunung Sanghyang</h2>
+                    <p class="text-sm leading-relaxed mb-4">Kecak Dance adalah salah satu tarian tradisional Bali yang terkenal, dan pertunjukan Kecak Dance di Uluwatu menjadi salah satu atraksi budaya yang paling dicari di pulau ini.Kawasan sekitarnya dikenal dengan keindahan alamnya, termasuk hutan </p>
+                    <a href="sanghyang.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+
+</body>
+</html>

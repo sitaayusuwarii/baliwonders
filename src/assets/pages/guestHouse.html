@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    
+    <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script>
+<!-- End Navbar --><br>
+    <div class="container mx-auto px-4 py-8">
+       
+        <h1 class="text-center text-4xl font-bold mb-10">Penginapan - Guest House</h1>
+            
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Bali Serenity Guest House -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/guestHouse/Bali Serenity Guest House.png" alt="Bali Serenity Guest House" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Bali Serenity Guest House</h2>
+                    <p class="text-sm leading-relaxed mb-4">Bali Serenity Guest House menawarkan suasana tenang dan damai, terletak di tengah sawah yang hijau. Guest house ini menyediakan kamar-kamar nyaman dengan dekorasi tradisional Bali, lengkap dengan kolam renang dan area relaksasi </p>
+                    <a href="ghSerenity.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Sunset Paradise Guest House -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/guestHouse/sunset paradise.jpg" alt="Sunset Paradise Guest House" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Sunset Paradise Guest House</h2>
+                    <p class="text-sm leading-relaxed mb-4">Terletak di dekat pantai, Sunset Paradise Guest House menawarkan pemandangan matahari terbenam yang menakjubkan. Guest house ini menyediakan kamar-kamar modern dengan balkon pribadi.</p>
+                    <a href="ghParadise.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Tropical Oasis Guest House-->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/guestHouse/Tropical Oasis Guest House.jpg" alt="Tropical Oasis Guest House" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Tropical Oasis Guest House</h2>
+                    <p class="text-sm leading-relaxed mb-4">Tropical Oasis Guest House dikelilingi oleh taman tropis yang rimbun, menciptakan suasana sejuk dan alami. Fasilitas yang ditawarkan termasuk kolam renang, area BBQ, dan penyewaan sepeda untuk menjelajahi sekitar.</p>
+                    <a href="ghTropicalOasis.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Bali Dreamland Guest House -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/guestHouse/dreamland guest house.jpg" alt="Bali Dreamland Guest House" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Bali Dreamland Guest House</h2>
+                    <p class="text-sm leading-relaxed mb-4">Bali Dreamland Guest House menawarkan pemandangan laut yang spektakuler dan akses mudah ke pantai. Dengan dekorasi yang elegan dan fasilitas modern, guest house ini juga menyediakan layanan spa dan yoga.</p>
+                    <a href="ghDreamland.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Ubud Harmony Guest House -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/guestHouse/Ubud Harmony Guest House.jpg" alt="Ubud Harmony Guest House" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Ubud Harmony Guest House</h2>
+                    <p class="text-sm leading-relaxed mb-4">Terletak di jantung Ubud, Ubud Harmony Guest House menawarkan pengalaman budaya yang autentik. Kamar-kamarnya didekorasi dengan sentuhan seni lokal, dan tamu dapat menikmati kegiatan seperti kelas memasak, yoga, dan tur </p>
+                    <a href="ghHarmony.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <!-- Bali Bliss Guest House -->
+            <div class="flex flex-col w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="w-full h-64 overflow-hidden">
+                    <img src="../img/guestHouse/Bali Bliss Guest House.jpg" alt="Bali Bliss Guest House" class="w-full h-full object-cover transform transition duration-300 hover:scale-110">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h2 class="text-xl font-bold mb-4">Bali Bliss Guest House</h2>
+                    <p class="text-sm leading-relaxed mb-4">Bali Bliss Guest House menawarkan kenyamanan modern dengan suasana tenang di daerah pedesaan. Fasilitas termasuk kolam renang infinity, restoran dengan masakan lokal dan internasional, serta layanan tur untuk menjelajahi keindahan Bali.</p>
+                    <a href="ghBliss.html" class="inline-block mt-4 px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow-md transition duration-300 hover:bg-yellow-500">Baca Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </div>
+ <!-- footer -->
+ <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+</body>
+</html>

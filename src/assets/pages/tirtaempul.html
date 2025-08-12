@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pura Tirta Empul</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+     <!--nav start-->
+<nav class="fixed w-full shadow p-4 px-28 bg-white z-50">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center w-80">
+            <!-- Container text dan logo -->
+            <div class="text-xl font-bold flex items-center space-x-2">
+                <span class="text-black">Bali</span>
+                <span class="text-blue-700 flex items-center">
+                    Travel
+                    <!-- Logo -->
+                    <img src="../img/logo-bali.png" alt="Logo" class="w-8 h-8">
+                </span>
+            </div>
+        </div>
+        <div class="flex w-32 justify-between font-bold space-x-2">
+            <a href="home.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Home</a>
+            <div class="relative">
+                <button class="text-gray-500 hover:text-blue-500 transition duration-200 focus:outline-none">
+                    Kategori
+                </button>
+                <div class="absolute hidden mt-2 w-48 bg-white shadow-lg rounded-lg ring-1 ring-black ring-opacity-5 group-hover:block">
+                    <a href="home.html#destinasi-wisata" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Destinasi</a>
+                    <a href="home.html#penginapan" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Penginapan</a>
+                    <a href="home.html#wahana" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Wahana</a>
+                </div>
+            </div>
+            <a href="galerry.html" class="text-gray-500 hover:text-blue-500 transition duration-200">Galerry</a>
+        </div>
+    </div>
+</nav>
+<script>
+    // Script untuk menampilkan dropdown menu saat klik pada tombol
+    document.querySelector('button').addEventListener('click', function() {
+        const dropdownContent = this.nextElementSibling;
+        dropdownContent.classList.toggle('hidden');
+    });
+</script><br><br>
+<!-- End Navbar -->
+
+    <div id="homeSection" class="w-full h-screen bg-no-repeat bg-center bg-cover bg-fixed bg-scroll bg-changing" style="background-image: url('../img/tirtaempul.jpg');">
+        <div class="flex items-center justify-start min-h-screen px-28 py-16"> 
+            <div class="text-left"> 
+                <h1 class="text-white text-7xl font-bold text-shadow">Pura Tirta Empul</h1>
+                <h2 class="text-white text-5xl mt-2 text-shadow font-semibold">Tampaksiring</h2> 
+        </div>
+        
+    </div>
+    <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/bertanya.png" alt="Question Mark" class="w-40 h-40 mr-4">
+            <div>
+                <h2 class="text-xl font-bold">Apa sih Itu Pura Tirta Empul?</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Pura Tirta Empul adalah salah satu pura yang paling penting dan terkenal di Bali, Indonesia. Terletak di Desa Manukaya, Kecamatan Tampaksiring, Kabupaten Gianyar, pura ini memainkan peran sentral dalam praktik keagamaan dan budaya Hindu Bali.<br><br>
+
+                    Pura Tirta Empul, sebuah pura Hindu yang megah dan terkenal di Bali, telah lama menjadi ikon budaya dan spiritual pulau dewata. Terletak di desa Tampak Siring, pura ini mengundang pengunjung untuk merenung dalam keindahan alam dan makna mendalam dari ritual pembersihan spiritualnya.<br><br>
+
+                </p>
+            </div>
+        </div>
+    
+        <div class="flex items-center mt-8">
+           
+            <div>
+                <h2 class="text-xl font-bold">Lokasi Pura Tirta Empul</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Pura Tirta Empul terletak di Desa Manukaya, Kecamatan Tampaksiring, Kabupaten Gianyar, Bali, Indonesia. Letaknya yang strategis dan pemandangan yang memukau menjadikannya salah satu destinasi wisata dan spiritual yang penting di Bali.<br><br>
+
+                    Desa Manukaya adalah sebuah desa kecil yang terletak di Kecamatan Tampaksiring, Kabupaten Gianyar. Desa ini dikenal dengan suasana pedesaannya yang tenang dan lingkungan alami yang masih terjaga. Manukaya terletak di wilayah pegunungan yang dikelilingi oleh hutan tropis dan sawah terasering, memberikan latar belakang yang indah dan menenangkan.<br><br>
+
+                </p>
+                
+            </div>
+            <img src="../img/lokasi.png" alt="Map" class="w-40 h-40 mr-2">
+        </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+        <div class="flex items-center mb-4">
+            <img src="../img/tirtaempul2.jpg" alt="pura tirta empul" class="w-64 h-64 mr-4 object-cover rounded-full">
+            <div>
+                <h2 class="text-xl font-bold">Sejarah Pura Tirta Empul</h2>
+                <p class="w-4/5 my-4 text-gray-700">
+                    Pura Tirta Empul didirikan pada abad ke-10 oleh Raja Bali, Sri Mayadenawa. Menurut legenda, setelah kalah dalam pertempuran melawan para dewa, Raja Mayadenawa menciptakan mata air suci di lokasi ini sebagai bentuk pembalasan dan untuk memberikan pembersihan spiritual. Nama "Tirta Empul" berarti "air suci yang memancar" dalam bahasa Bali, mencerminkan keberadaan kolam suci di pura ini. Kolam utama pura memiliki 13 pancuran yang dianggap memiliki kekuatan spiritual. Air dari kolam ini digunakan dalam upacara pembersihan spiritual yang disebut melukat, di mana umat Hindu membasuh diri untuk menghilangkan energi negatif dan penyakit. Pura ini juga menjadi pusat bagi berbagai upacara keagamaan dan festival yang melibatkan masyarakat lokal.<br><br>
+    
+                </p>
+            </div>
+        </div>
+    </div><br>
+    
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-lg">
+            <div>
+                <h2 class="text-xl font-bold flex items-center justify-center mb-4">Informasi kunjungan Pura Tirta Empul</h2>
+                <p class="mt-2 text-gray-700">
+                            <div>
+                                <h2 class="text-lg font-semibold">Jam Buka dan Tiket Masuk:</h2>
+                            </div>
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Jam Buka:</strong></p>
+                            
+                                <ul class="list-disc pl-4">
+                                    <li>Senin - Minggu: 09.00 - .... Wita </li>
+                                    
+                                </ul>
+                            </div>
+
+                            <div class="mt-2 text-gray-700 ml-4">
+                                <p><strong>Tiket Masuk:</strong></p>
+                                
+                                <ul class="list-disc pl-4">
+                                    <li>wisatawan domestik: Rp 50.000</li>
+                                    <li>wisatawan mancanegara: Rp 100.000</li>
+                                    
+                                </ul>
+                            </div><br>
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Penampilan & Fasilitas :</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Kolam Suci: Tempat utama di pura ini adalah kolam dengan 13 pancuran air yang digunakan untuk upacara penyucian. Pengunjung bisa mengikuti ritual penyucian jika diizinkan oleh penjaga pura.</li>
+                                    <li>Pura: Terdapat beberapa bangunan pura di kompleks ini, termasuk Pura Penataran Agung, Pura Malukat, dan Pura Jaba Pura.</li>
+                                    <li>Area Parkir dan Fasilitas: Ada area parkir, serta fasilitas seperti toilet dan tempat istirahat.</li>
+                                    
+                                </ul>
+                            </div><br>
+                            
+                            
+                            <div>
+                                <h2 class="text-lg font-semibold">Acara dan Upacara :</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Pura Tirta Empul sering mengadakan upacara keagamaan yang melibatkan proses penyucian. Jika Anda beruntung, Anda bisa menyaksikan ritual-ritual ini, tetapi pastikan untuk mengikuti petunjuk dan menghormati privasi para peserta upacara.</li>
+                                   
+                                    
+                                </ul>
+                            </div><br>
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Kegiatan :</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Selain ritual penyucian, pengunjung dapat menikmati keindahan arsitektur pura, menjelajahi lingkungan sekitar yang hijau, dan berinteraksi dengan penduduk lokal.</li>
+                                   
+                                    
+                                </ul>
+                            </div><br>
+
+                            <div>
+                                <h2 class="text-lg font-semibold">Kebijakan Kunjungan:</h2>
+                            </div>
+                            <div class="w-4/5 my-4 text-gray-700 ml-4">
+                                <ul class="list-disc pl-4">
+                                    <li>Pakaian: Pengunjung diwajibkan memakai sarung dan selendang sebagai tanda penghormatan. Sarung dan selendang biasanya disediakan oleh pihak pura jika Anda tidak membawa sendiri.</li>
+                                    <li>Etika: Selalu berbicara dengan sopan, hormati adat istiadat, dan jangan mengambil foto di area yang dilarang.</li>
+                                   
+                            
+                                </ul>
+                            </div>
+                            
+                            
+                        </div>
+
+                        
+                    </div>
+
+                    <section class="client bg-gray-100 py-16">
+                        <div class="container mx-auto">
+                            <h2 class="text-3xl font-semibold text-center mb-8">Apa Yang Orang Katakan?</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Pura Tirta Empul menawarkan kesempatan untuk merenung dan menemukan ketenangan batin. Pengalaman ini mengingatkan saya akan pentingnya keseimbangan dan kedamaian dalam hidup.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cewek1.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Mengunjungi Pura Tirta Empul adalah salah satu pengalaman paling menenangkan yang pernah saya rasakan. Setiap sudut pura dan kolam suci menyampaikan energi yang luar biasa.
+                                    </p>
+                                </div>
+                    
+                                <div class="bg-white rounded-lg shadow-lg p-6">
+                                    <img src="../img/cowok2.jpeg" alt="client" class="rounded-full w-20 h-20 mx-auto mb-4">
+                                    <p class="text-gray-700 text-center">
+                                        Saya merasa diberkati karena bisa menjadi bagian dari upacara yang begitu khas dan penuh makna. Pura Tirta Empul memberikan saya perspektif baru tentang kehidupan dan spiritualitas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+  <!-- footer -->
+  <footer class="footer bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="footer_col">
+                <h3 class="text-2xl font-semibold">Bali Travel</h3>
+                <p class="mt-4 leading-7">
+                    Bali travel adalah istilah yang merujuk pada aktivitas atau industri perjalanan yang berkaitan dengan destinasi wisata Bali. Bali travel mencakup semua aspek yang mempengaruhi pengalaman wisatawan yang berkunjung ke Bali, mulai dari perencanaan perjalanan hingga pelaksanaan aktivitas dan pengalaman selama di sana.
+                </p>
+                <p class="mt-4 leading-7">
+                    Bali memiliki beberapa destinasi wisata terkenal yang sangat menarik untuk dikunjungi, termasuk Garuda Wisnu Kencana (GWK), Tanah Lot, Kelingking Beach di Nusa Penida, pertunjukan Tari Kecak, Tegalalang Rice Terrace, dan Monkey Forest dan masih banyak lagi mencakup baik dalam penginapan maupun wahana yang ada di Bali.
+                </p>
+            </div>
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Information</h4>
+                <div class="flex items-center mt-2">
+                    <a href="https://wa.me/6281943358365?" target="_blank" class="flex items-center">
+                        <img src="../img/whatsapp.png" alt="wa" class="h-6 w-6 mr-2">
+                        <p>whatsapp</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.tiktok.com/@baliwonders._?_t=8ojGLUS3SQn&_r=1" target="_blank" class="flex items-center">
+                        <img src="../img/tiktok.webp" alt="Tiktok" class="h-6 w-6 mr-2">
+                        <p>Tiktok</p>
+                    </a>
+                </div>
+                
+                <div class="flex items-center mt-2">
+                    <a href="https://www.instagram.com/bali_wonders?igsh=MWt0MjNibnQyb2J2Mg%3D%3D&utm_source=qr" target="_blank" class="flex items-center">
+                        <img src="../img/instagram.png" alt="ig" class="h-6 w-6 mr-2">
+                        <p>Instagram</p>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <div class="footer_col">
+                <h4 class="text-2xl font-semibold">Top Kategori</h4>
+                <a href="home.html#destinasi-wisata" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-4 hover:bg-gray-700 transition duration-200">Destinasi Wisata</a>
+                <a href="home.html#penginapan" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Penginapan</a>
+                <a href="home.html#wahana" class="block bg-gray-800 text-white py-2 px-4 rounded-lg mt-2 hover:bg-gray-700 transition duration-200">Wahana</a>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-600 pt-8 text-center">
+            Copyright @BaliTravel
+        </div>
+    </div>
+</footer>
+<!-- end footer -->
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+</body>
+</html>
